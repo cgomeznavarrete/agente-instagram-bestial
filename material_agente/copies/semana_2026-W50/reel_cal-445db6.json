@@ -1,0 +1,46 @@
+{
+  "hook": "¿Cuántas salsas has probado que te hicieron arrepentir... y pedir más?",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Fondo negro absoluto. Tipografía blanca en bold, entra con glitch rápido desde el centro. Corte brusco en beat.",
+      "texto_pantalla": "¿Cuántas salsas te hicieron arrepentir... y pedir más?"
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Fondo negro. Aparece letra por letra con efecto de chispa eléctrica y sonido de brasa encendida. Ritmo acelerado, cada letra cae en beat.",
+      "texto_pantalla": "T-A-T-E-M-A-D-A  A-H-U-M-A-D-A"
+    },
+    {
+      "segundo": "8-15",
+      "visual": "Tipografía cinética. Frases que entran y salen en cortes rápidos sobre fondo negro. Color rojo quemado en palabras clave. Ritmo de golpe en cada corte.",
+      "texto_pantalla": "No pica por picar. Pica porque tiene historia. Tatemada. Ahumada. Bestial."
+    },
+    {
+      "segundo": "15-20",
+      "visual": "Zoom out tipográfico. El nombre completo 'SALSAS BESTIAL' aparece centrado con destellos sutiles. Fondo negro. Sin producto físico.",
+      "texto_pantalla": "SALSAS BESTIAL — La que te cambia el paladar."
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Corte limpio a fondo negro con texto centrado, tipografía limpia y directa. Cierre con logo de marca en la esquina inferior.",
+      "texto_pantalla": "El link está en bio. Ya sabes qué hacer. 🔥"
+    }
+  ],
+  "caption": "Hay salsas que pican. Y hay salsas que te reconfiguran el paladar para siempre... La Tatemada Ahumada es de las segundas — y una vez que la pruebas, no hay vuelta atrás. ¿A quién le mandarías una de estas?",
+  "cta": "Pídela aquí → https://wa.me/573005864523 | ¿A quién le mandarías una de estas?",
+  "hashtags": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#SalsaPicante",
+    "#PicanteLatino",
+    "#SalsaArtesanal",
+    "#RetoDePicante",
+    "#ComidaLatina",
+    "#SalsaLovers",
+    "#Foodie",
+    "#PicanteReal"
+  ],
+  "mood_musica": "energetico",
+  "hook_audio": "¿Cuántas salsas has probado que te hicieron arrepentir... y pedir más?"
+}

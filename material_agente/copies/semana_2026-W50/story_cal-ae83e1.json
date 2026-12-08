@@ -1,0 +1,16 @@
+{
+  "texto_principal": "POV: Tu tío y la salsa. En todo.",
+  "texto_secundario": "La Tatemada Ahumada no discrimina platos. 😅",
+  "cta": "Responde la encuesta — sabemos quién eres",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "¿Eres de los que comparten la salsa o la escondes? | A: La comparto (soy generoso) | B: Ni de chiste — es mía"
+  },
+  "descripcion_visual": "Fondo en color de marca (rojo intenso o negro de identidad Bestial). Tipografía bold, blanca, estilo meme latinoamericano — sin filtros sobre el logo ni el frasco. Si aparece el producto, foto limpia sin alteración de colores. Sticker de encuesta de Instagram nativo, ubicado en la mitad inferior de la pantalla. Texto principal centrado, grande, que se lea en menos de 2 segundos. Segunda story de seguimiento con el mismo fondo, solo texto secundario y un emoji estratégico.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#SalsaPicante",
+    "#PiqueSinFronteras"
+  ]
+}

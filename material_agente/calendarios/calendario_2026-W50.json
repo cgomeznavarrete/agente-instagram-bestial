@@ -1,0 +1,211 @@
+{
+  "semana": "2026-W50",
+  "fecha_inicio": "2026-12-07",
+  "fecha_fin": "2026-12-13",
+  "fecha_generacion": "2026-12-08T03:18:01.764152",
+  "estado": "borrador",
+  "campana_activa": null,
+  "entradas": [
+    {
+      "id": "cal-445db6",
+      "dia": "lunes",
+      "fecha": "2026-12-07",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "reel",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "awareness",
+      "concepto": "Reel de apertura de semana. Video animado con tipografía cinética sobre fondo negro. Hook de voz en off (texto generado): '¿Cuántas salsas has probado que te hicieron arrepentir... y pedir más?' Transición rápida al nombre de la salsa Tatemada Ahumada escrito letra por letra con sonido de chispa. Cierre con CTA: 'El link está en bio. Ya sabes qué hacer.' Duración sugerida: 15-18 segundos. Ritmo acelerado, cortes en beat. Sin producto físico en pantalla, todo tipografía y color de marca. Copy del caption: 'Hay salsas que pican. Y hay salsas que te cambian el paladar para siempre... La Tatemada Ahumada es de las segundas. 🔥 Link en bio.'",
+      "material_sugerido": [
+        "agente/generado/reel_tipografia_hook_lunes.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-ae83e1",
+      "dia": "lunes",
+      "fecha": "2026-12-07",
+      "hora_publicacion": "20:30",
+      "tipo_contenido": "story",
+      "pilar": "humor_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Story con plantilla de texto estilo meme colombiano. Fondo color de marca. Texto: 'POV: Le prestas la salsa a tu tío en la parranda y se la echa a TODO.' Segunda story de seguimiento: 'Eso es lo que hace la Tatemada Ahumada. No discrimina platos. 😅' Incluye sticker de encuesta: '¿Eres de los que comparten la salsa o la escondes?' Opción A: La comparto (soy generoso) / Opción B: Ni de chiste (es mía). Objetivo: interacción rápida y datos de audiencia.",
+      "material_sugerido": [
+        "agente/generado/story_meme_tio_parranda.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-eed725",
+      "dia": "martes",
+      "fecha": "2026-12-08",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "story",
+      "pilar": "behind_the_scenes",
+      "objetivo": "comunidad",
+      "concepto": "Story de texto puro, estilo mensaje de WhatsApp, fondo oscuro con tipografía informal. Texto: 'Martes de producción. Cada frasco de Tatemada Ahumada pasa por un proceso que no se apresura. El ahumado toma su tiempo — igual que el buen sabor.' Segunda story: pregunta abierta con sticker de caja de respuestas: '¿Qué comida de tu infancia mejoraría con una salsa así?' Humaniza la marca sin necesitar fotos reales.",
+      "material_sugerido": [
+        "agente/generado/story_texto_bts_martes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-6eb248",
+      "dia": "miercoles",
+      "fecha": "2026-12-09",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "carrusel",
+      "pilar": "educacion_sobre_salsas",
+      "objetivo": "educacion",
+      "concepto": "Carrusel de 6 slides diseñado con tipografía y gráficos ilustrativos (sin fotos de producto real). Título slide 1: 'Por qué una salsa tatemada sabe diferente a todo lo que has probado.' Slide 2: Qué significa tatemar — proceso de asar directo al fuego hasta quemar ligeramente. Slide 3: Por qué el ahumado cambia la química del sabor (explicación simple, sin tecnicismos). Slide 4: Qué alimentos se potencian con este perfil de sabor (tacos, carnes, huevos, sopas). Slide 5: La diferencia entre picante de salsa industrial vs. picante artesanal. Slide 6 (CTA): 'Ya sabes la teoría. Ahora pruébala. WhatsApp en bio.' Copy caption: 'La mayoría compra salsa sin saber qué está comprando. Esto es lo que cambia cuando entiendes el proceso... 👇 Desliza.'",
+      "material_sugerido": [
+        "agente/generado/carrusel_educacion_tatemado_6slides.pdf"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-e5e56d",
+      "dia": "miercoles",
+      "fecha": "2026-12-09",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "testimonios_y_ugc",
+      "objetivo": "comunidad",
+      "concepto": "Story de solicitud de UGC. Diseño limpio con texto: '¿Ya probaste la Tatemada Ahumada? Etiquétanos en tu foto o video y la compartimos aquí.' Sticker de cuenta regresiva a viernes (día de publicación de testimonios). Segunda story: '¿Cuál fue tu reacción la primera vez que la probaste?' con sticker de slider de emoji de fuego. Construye base de testimonios orgánicos para semanas futuras.",
+      "material_sugerido": [
+        "agente/generado/story_solicitud_ugc_miercoles.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-43e6d1",
+      "dia": "jueves",
+      "fecha": "2026-12-10",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "reel",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "engagement",
+      "concepto": "Reel de receta express animada — ilustración o motion graphics estilo flat design latinoamericano. Receta: Huevos pericos con Tatemada Ahumada (desayuno colombiano clásico elevado). Hook de texto en pantalla: 'El desayuno que hacías mal toda la vida.' Pasos en cortes rápidos ilustrados: tomate, cebolla, huevo, y el toque final — la salsa. Texto final: 'Dos cucharadas. Eso es todo lo que le faltaba.' Duración: 20-25 segundos. Música: ritmo tropical moderno sin copyright. Copy caption: 'Los pericos del domingo nunca van a ser los mismos. La receta completa está en el video — y el ingrediente que faltaba, en bio.'",
+      "material_sugerido": [
+        "agente/generado/reel_receta_pericos_animado.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-c41c6a",
+      "dia": "jueves",
+      "fecha": "2026-12-10",
+      "hora_publicacion": "20:30",
+      "tipo_contenido": "story",
+      "pilar": "lifestyle_y_comunidad",
+      "objetivo": "comunidad",
+      "concepto": "Story interactiva de trivia rápida. Fondo de color con pregunta: '¿Cuántos tipos de chiles se pueden usar para hacer una salsa tatemada?' Opciones: A) Solo 1 / B) Entre 3 y 5 / C) Más de 10. Respuesta en segunda story: 'La respuesta es C — y nosotros sabemos cuáles combinan mejor para la Tatemada Ahumada 👊' Cierre: 'Síguenos para aprender más de lo que nadie te cuenta sobre salsas.' Genera interacción sin necesitar material visual complejo.",
+      "material_sugerido": [
+        "agente/generado/story_trivia_chiles_jueves.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-de6415",
+      "dia": "viernes",
+      "fecha": "2026-12-11",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "humor_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Post estático de diseño tipográfico. Frase central en tipografía bold sobre fondo de color de marca: 'El que dice que no le gusta el picante... nunca ha probado la salsa correcta.' Subtexto pequeño debajo: 'Salsas Bestial. Para los que ya saben — y para los que están a punto de descubrir.' Sin producto en imagen, puro texto con identidad visual fuerte. Copy caption: 'Se los decimos con respeto y con cariño. Pero se los decimos. ¿A quién le mandas esto hoy? 😏'",
+      "material_sugerido": [
+        "agente/generado/post_frase_humor_viernes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-9221e6",
+      "dia": "viernes",
+      "fecha": "2026-12-11",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "post",
+      "pilar": "beneficios_del_producto",
+      "objetivo": "awareness",
+      "concepto": "Post estático con diseño de lista visual estilo infográfico minimalista — sin bullets en caption. Diseño muestra tres íconos ilustrados con texto corto: 1) Ingredientes naturales sin conservantes artificiales. 2) Proceso artesanal — cada lote hecho a mano. 3) Sabor que funciona en cualquier comida — desde el desayuno hasta la cena. Fondo oscuro, tipografía blanca, acento en color de marca. Copy caption: 'No es solo salsa. Es el resultado de no conformarse con lo que ya existía en el mercado. La Tatemada Ahumada — hecha para paladares que exigen más.'",
+      "material_sugerido": [
+        "agente/generado/post_beneficios_infografico_viernes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-ec026e",
+      "dia": "domingo",
+      "fecha": "2026-12-13",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "como_comprar",
+      "objetivo": "ventas",
+      "concepto": "Post de conversión directa. Diseño tipográfico con llamado a acción claro. Texto principal: 'Domingo de parranda, de familia, de esas comidas que duran horas. Ya sabes qué le falta.' CTA visual grande: 'Escríbenos al WhatsApp — link en bio — y te contamos cómo llega hasta tu puerta.' Diseño limpio, sin saturar. Incluye número de WhatsApp visible en la imagen: wa.me/573005864523. Copy caption: 'El domingo sin buena salsa es un domingo desperdiciado. Hoy despachamos. Escríbenos y listo. 🌶️'",
+      "material_sugerido": [
+        "agente/generado/post_conversion_domingo_cta.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    }
+  ],
+  "notas_estrategia": "Sin material visual disponible, toda la producción recae en contenido generado por el agente: texto, diseño tipográfico, ilustración y video animado. Con engagement en 3.36% y cero seguidores nuevos la semana anterior, la estrategia prioriza Reels para aprovechar el alcance orgánico del algoritmo 2026, abre con un hook provocador el lunes para capturar atención fría, y cierra el domingo con conversión directa vía WhatsApp. Se alterna pilar cada día evitando repetición consecutiva. Los dos Reels llevan los hooks más agresivos de la semana. El carrusel educativo va a mitad de semana para retener a quienes ya nos descubrieron. Las Stories funcionan como hilo conductor diario que humaniza la marca sin depender de fotos del producto. Distribución: lunes, miércoles, jueves, viernes y domingo tienen publicaciones en feed/reel/carrusel; martes y sábado se cubren con stories para respetar el límite de 4 piezas diarias y dar respiro al feed."
+}

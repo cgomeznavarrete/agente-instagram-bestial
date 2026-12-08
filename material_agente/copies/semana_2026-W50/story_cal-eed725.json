@@ -1,0 +1,17 @@
+{
+  "texto_principal": "El ahumado no se apresura. Punto.",
+  "texto_secundario": "Cada frasco de Tatemada Ahumada sale cuando tiene que salir — no antes.",
+  "cta": "Responde abajo 👇",
+  "elemento_interactivo": {
+    "tipo": "pregunta",
+    "contenido": "¿Qué comida de tu infancia mejoraría con una salsa así?"
+  },
+  "descripcion_visual": "Fondo negro profundo, tipografía sans-serif blanca estilo mensaje de notas de voz — desordenada pero legible. El texto principal en tamaño grande, el secundario en gris claro más pequeño debajo. Sin fotos. Sin adornos. Solo texto y la caja de respuestas de Instagram anclada en la parte inferior. Atmósfera de mensaje de WhatsApp enviado a las 2am por alguien que en serio ama cocinar.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#SalsaArtesanal",
+    "#PicanteReal",
+    "#HechoConCalma"
+  ]
+}

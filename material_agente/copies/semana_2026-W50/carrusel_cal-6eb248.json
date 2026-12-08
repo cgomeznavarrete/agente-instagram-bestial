@@ -1,0 +1,62 @@
+{
+  "caption_principal": "La mayoría compra salsa sin saber qué está comprando. Y no es su culpa — nadie les explicó la diferencia. Esto es lo que cambia cuando entiendes el proceso... 👇 Desliza.",
+  "cta_caption": "¿Sabías que la salsa que usas puede arruinar o elevar un plato completo? Cuéntanos abajo qué salsa no puede faltar en tu cocina.",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#PicanteArtesanal",
+    "#Tatemar",
+    "#SalsaAhumada",
+    "#CocinaLatina",
+    "#SalsasMexicanas",
+    "#FoodLovers",
+    "#PicanteReal",
+    "#ArtesanalEsMejor",
+    "#SaborProfundo",
+    "#CocinaEnCasa"
+  ],
+  "slides": [
+    {
+      "numero": 1,
+      "titulo": "Por qué una salsa tatemada sabe diferente a todo lo que has probado.",
+      "subtitulo": "No es magia. Es proceso.",
+      "descripcion_visual": "Fondo oscuro casi negro con tipografía bold en blanco y un detalle de llamas o brasas ilustradas en tono naranja quemado en la parte inferior. El nombre 'Salsas Bestial' en esquina inferior derecha, pequeño pero visible. Sin fotos de producto. Sensación de calor e intensidad.",
+      "tipo": "portada"
+    },
+    {
+      "numero": 2,
+      "titulo": "Tatemar = asar directo al fuego hasta quemar ligeramente.",
+      "subtitulo": "No es un error. Es la técnica.",
+      "descripcion_visual": "Ilustración minimalista de un chile o jitomate sobre una llama directa, con marcas de quemado visibles. Fondo tierra o café oscuro. Tipografía limpia, una sola idea por slide. Pequeña nota al pie: 'Del náhuatl: tatema — tostar al fuego.'",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 3,
+      "titulo": "El fuego rompe los azúcares del chile. Eso crea un sabor que ningún proceso industrial puede copiar.",
+      "subtitulo": "La caramelización + el humo = profundidad real.",
+      "descripcion_visual": "Gráfico simple tipo diagrama: una flecha que va de 'chile crudo' → 'fuego directo' → 'sabor complejo'. Iconos ilustrados, no fotos. Fondo en tono gris carbón. Texto en blanco con acento en color naranja para las palabras clave.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 4,
+      "titulo": "Con qué va bestial esta salsa:",
+      "subtitulo": "Tacos. Carnes a la brasa. Huevos rancheros. Sopas. Todo lo que merece más sabor.",
+      "descripcion_visual": "Cuatro ilustraciones simples en cuadrícula: un taco, una carne a la parrilla, un plato de huevos y un tazón de sopa. Estilo línea limpia, sin color excesivo. Fondo crema o beige cálido. Tipografía atrevida arriba, descripciones pequeñas bajo cada ícono.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 5,
+      "titulo": "Picante industrial: vinagre + chile en polvo + conservantes. Picante artesanal: fuego, tiempo y punto exacto de quemado.",
+      "subtitulo": "Una quema la lengua. La otra la enamora.",
+      "descripcion_visual": "Diseño dividido en dos mitades: izquierda en gris frío con etiqueta genérica tachada, derecha en negro cálido con llama ilustrada. Contraste visual fuerte. Tipografía que refuerza la comparación sin nombrar marcas. Salsas Bestial en la mitad derecha.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 6,
+      "titulo": "Ya sabes la teoría. Ahora pruébala.",
+      "subtitulo": "Salsa Tatemada Ahumada — Salsas Bestial. WhatsApp en bio. 🔥",
+      "descripcion_visual": "Slide de cierre con fondo negro total. Tipografía grande y bold en blanco para el título. Subtítulo en naranja. Logo de Salsas Bestial centrado y prominente. Ícono de WhatsApp pequeño junto al CTA. Sin fotos de producto, solo marca e instrucción clara de acción.",
+      "tipo": "cta"
+    }
+  ]
+}

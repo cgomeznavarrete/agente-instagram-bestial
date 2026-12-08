@@ -1,0 +1,17 @@
+{
+  "texto_principal": "¿Cuántos chiles lleva una salsa tatemada?",
+  "texto_secundario": "Más de lo que crees — adivina.",
+  "cta": "Toca tu respuesta 👇",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "A) Solo 1 / B) Entre 3 y 5 / C) Más de 10 — ¿cuál es tu respuesta?"
+  },
+  "descripcion_visual": "Fondo en color carbón oscuro o rojo quemado (sin filtros sobre logo). Tipografía blanca bold centrada. Sin fotos del producto en esta story — solo texto y encuesta nativa de Instagram. La segunda story revela la respuesta: fondo mismo color, texto grande 'C. Más de 10 🌶' y una línea abajo: 'Y nosotros sabemos cuáles combinan mejor — síguenos, esto apenas empieza.'",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#CulturaPickante",
+    "#SalsaArtesanal",
+    "#PicanteMexicano"
+  ]
+}

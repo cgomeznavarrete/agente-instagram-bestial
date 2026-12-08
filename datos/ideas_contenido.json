@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "ultima_actualizacion": "2026-11-24T01:28:57.896888",
+  "ultima_actualizacion": "2026-12-08T03:21:03.891418",
   "banco_ideas": [
     {
       "id": "idea-4428a483",
@@ -2879,6 +2879,126 @@
       "concepto": "Reel de 15 segundos con una sola premisa: alguien saca el frasco de Tatemada Ahumada de una bolsa de mercado como si fuera el mejor regalo del mundo. Música que construya tensión y suelte en el momento del reveal. Copy: 'Hay compras que se sienten distintas. Ya sabes cuál es.'",
       "notas": "El 'unboxing emocional' sin ser literalmente un unboxing activa el deseo de compra de forma aspiracional. El formato es replicable por clientes reales, lo que puede generar UGC espontáneo.",
       "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-7503c66f",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "retos_y_pruebas_de_picante",
+      "concepto": "Reel de 30 segundos grabado en formato vertical tipo 'respuesta de TikTok': alguien reta a su mamá, abuela o tía a probar la Salsa Tatemada Ahumada directa con la cuchara. Sin edición fancy, solo la reacción real y el frasco en primer plano al final.",
+      "notas": "Las reacciones familiares generan comentarios masivos y compartidos. La figura de la abuela o mamá latinoamericana es culturalmente poderosa y muy identificable para el target 22-45. Bajo costo de producción, altísimo potencial de engagement orgánico.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-83341c38",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "recetas_y_maridajes",
+      "concepto": "Carrusel de 6 slides titulado 'Con qué NO combina la Tatemada Ahumada' — pero el giro es que todo lo que aparece sí combina perfecto. Cada slide muestra una comida 'inesperada': huevos revueltos, pasta, aguacate solo, arroz blanco. Foto real del frasco al lado de cada plato.",
+      "notas": "El formato de 'contraintuitivo' genera curiosidad y swipes. Posiciona la salsa como versátil sin decirlo explícitamente. Fácil de producir con fotografía casera real, lo que refuerza la autenticidad de marca.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-94bfbcc0",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "humor_picante",
+      "concepto": "Foto del frasco sobre una mesa con restos de comida visible — nada estilizado. Copy construido como un mensaje de WhatsApp que alguien le manda a un amigo a las 11pm: 'oye... ¿tienes más salsa bestial? la terminé. toda. en un día. no estoy bien.'",
+      "notas": "El tono confesional y la hora nocturna conectan directamente con comportamientos reales del target. La foto 'imperfecta' refuerza autenticidad. Este tipo de copy tiene altísima tasa de guardado y etiquetado de amigos en comentarios.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-a688c1e7",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "behind_the_scenes",
+      "concepto": "Serie de 5 stories mostrando el proceso de tatemado real: el fuego, los chiles ennegrecidos, el olor que 'se siente a través de la pantalla'. Sin voz en off, solo texto superpuesto con frases cortas y un sonido de fondo ambiental de cocina.",
+      "notas": "Educa sobre el proceso de tatemado —diferenciador clave del producto— sin parecer clase magistral. El formato stories permite secuencia narrativa sin exigir mucha producción. Refuerza el pilar artesanal que valora el target.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-6a2dd156",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "educacion_sobre_salsas",
+      "concepto": "Reel de 45 segundos estilo 'el que sabe, sabe': una voz explica en lenguaje callejero la diferencia entre una salsa tatemada de verdad y una salsa con saborizante ahumado artificial. Termina con el frasco y la frase: 'ahora ya no te pueden engañar'.",
+      "notas": "Educa sin aburrir usando jerga latinoamericana auténtica. Posiciona Bestial como referente de calidad sin atacar competidores directamente. El cierre empoderador genera guardados y compartidos entre foodlovers.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-bd4a5f09",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "testimonios_y_ugc",
+      "concepto": "Foto del frasco con una pantalla de celular apoyada al lado mostrando una captura de conversación real de cliente — sin editar, con nombre en gris. Copy minimalista: solo la frase más brutal del testimonio, sin contexto adicional. Que el cliente hable solo.",
+      "notas": "La prueba social sin maquillaje convierte más que cualquier copy redactado. La imagen del celular real al lado del frasco es visualmente distintiva y genera credibilidad instantánea. Muy fácil de replicar con testimonios acumulados.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-34732c4c",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "como_comprar",
+      "concepto": "Carrusel de 4 slides con el título '¿Cómo llega la Bestial a tu puerta?' — slide 1: el frasco. Slide 2: capturas del WhatsApp de pedido real. Slide 3: foto del empaque listo para envío. Slide 4: CTA con el número de WhatsApp grande y visible.",
+      "notas": "Elimina la fricción de compra mostrando el proceso completo. Muchos seguidores no compran por no saber cómo. Este carrusel funciona como embudo directo de conversión y puede usarse como contenido anclado o destacado en perfil.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-2859d7c8",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "lifestyle_y_comunidad",
+      "concepto": "Reel de 20 segundos grabado en una reunión de amigos un domingo: alguien saca la Salsa Bestial de la cartera o la mochila como si fuera el objeto más valioso del mundo. Reacciones reales. Nada guionizado. Termina con un abrazo al frasco.",
+      "notas": "Retrata un comportamiento real del consumidor fanático que lleva su salsa a todas partes. Es identificable, gracioso y aspiracional a la vez. El domingo y las reuniones de amigos son momentos de alto consumo de contenido para el target latinoamericano.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-a7288a90",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "promociones_y_lanzamientos",
+      "concepto": "Story única —no serie— con un countdown timer real de 24 horas y el copy: 'Quedan X frascos. No porque nos quedemos sin ingredientes. Sino porque los hacemos así.' Fondo oscuro, frasco iluminado, sin más elementos.",
+      "notas": "La escasez percibida combinada con el argumento artesanal activa urgencia de compra sin sonar desesperado. El fondo oscuro con producto iluminado es visualmente impactante en formato story. Alto potencial de respuesta directa vía DM o WhatsApp.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-3f490392",
+      "fecha_generacion": "2026-12-08",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "beneficios_del_producto",
+      "concepto": "Carrusel de 5 slides titulado 'Lo que pasa cuando le metes Tatemada Ahumada a esto' — cada slide muestra un plato antes y después solo con texto descriptivo, sin edición de imagen. El 'después' siempre termina en la misma frase: 'ya no es lo mismo sin ella'.",
+      "notas": "Comunica versatilidad y potencia de sabor sin hacer promesas nutricionales ni médicas. El formato repetitivo del cierre crea un recurso de marca memorable. Genera guardados porque la gente quiere recordar las combinaciones sugeridas.",
+      "prioridad": "media",
       "usado": false,
       "fecha_uso": null
     }

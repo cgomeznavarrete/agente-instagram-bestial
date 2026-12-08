@@ -1,0 +1,41 @@
+{
+  "hook": "El desayuno que hacías mal toda la vida.",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Texto animado en pantalla estilo flat design, letras gruesas con fondo color tierra cálido. Sin producto todavía — pura provocación.",
+      "texto_pantalla": "El desayuno que hacías mal toda la vida."
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Cortes rápidos ilustrados al ritmo de la música: tomate picado cayendo, cebolla en rodajas girando, huevos rompiéndose en sartén. Estilo motion graphics latinoamericano, colores vibrantes, trazos gruesos.",
+      "texto_pantalla": "Tomate. Cebolla. Huevo. Lo de siempre..."
+    },
+    {
+      "segundo": "8-20",
+      "visual": "La sartén con los pericos casi listos. Pausa dramática de medio segundo. Mano animada aparece desde el borde del frame sosteniendo el frasco de Salsa Tatemada Ahumada. Se inclina lentamente. Dos cucharadas caen sobre los huevos con efecto de vapor y chispa ilustrada. El plato 'cobra vida' — brilla, vibra levemente en animación.",
+      "texto_pantalla": "Dos cucharadas. Eso es todo lo que le faltaba."
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Plano final del frasco de Salsa Tatemada Ahumada centrado en pantalla, sobre fondo con textura rústica. Logo visible, sin filtros. Texto aparece limpio debajo del producto.",
+      "texto_pantalla": "Salsas Bestial — Tatemada Ahumada. Encuéntrala en bio."
+    }
+  ],
+  "caption": "Los pericos del domingo nunca van a ser los mismos. La receta está en el video — y el ingrediente que faltaba, en bio. 🍳\n\n¿Tú con qué más la combinarías?",
+  "cta": "Pídela aquí → https://wa.me/573005864523",
+  "hashtags": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#HuevosPericos",
+    "#RecetasColombianas",
+    "#DesayunoColombiano",
+    "#SalsaPicante",
+    "#FoodiesColombia",
+    "#RecetasExpress",
+    "#CocinaLatina",
+    "#PicanteDeVerdad"
+  ],
+  "mood_musica": "upbeat_latino",
+  "hook_audio": null
+}
