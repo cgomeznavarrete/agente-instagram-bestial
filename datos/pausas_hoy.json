@@ -1,5 +1,7 @@
 {
-  "fecha": "2026-08-19",
-  "slots_pausados": [],
-  "pausado_todo": true
+  "fecha": "2026-12-15",
+  "slots_pausados": [
+    10
+  ],
+  "pausado_todo": false
 }
