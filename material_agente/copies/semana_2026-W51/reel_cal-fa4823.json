@@ -1,0 +1,41 @@
+{
+  "hook": "Los huevos del desayuno nunca volverán a ser iguales.",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Ilustración flat design de un plato de huevos revueltos humeantes, con zoom rápido hacia el centro. Fondo negro. Texto entra con efecto kinético tipo golpe.",
+      "texto_pantalla": "Los huevos del desayuno nunca volverán a ser iguales."
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Animación rápida: aparece ilustración de huevos rompiéndose en sartén, luego aguacate cortado a la mitad cayendo al plato. Ritmo al corte de la música.",
+      "texto_pantalla": "Huevos revueltos + aguacate... ya, eso lo hace cualquiera."
+    },
+    {
+      "segundo": "8-20",
+      "visual": "Aparece el frasco ilustrado de Salsa Tatemada Ahumada con un destello. Animación de la salsa cayendo sobre el plato en hilo dramático y lento — contraste con el ritmo rápido anterior. Corte rápido al plato completo terminado. Texto cinético word-by-word.",
+      "texto_pantalla": "Pero esto... esto es lo que faltaba. Salsa Tatemada Ahumada — ahumado, picante, brutal."
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Fade al logo de Salsas Bestial sobre fondo oscuro. Texto aparece debajo del logo con animación suave de entrada.",
+      "texto_pantalla": "El secreto era la salsa. 🔥 Pídela: wa.me/573005864523"
+    }
+  ],
+  "caption": "El desayuno que hacías todos los días — y nunca había llegado a su nivel. La diferencia estaba en un frasco. ¿Tú con qué la combinarías?",
+  "cta": "Pídela aquí → https://wa.me/573005864523",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#RecetasConPicante",
+    "#HuevosRevueltos",
+    "#DesayunoLatino",
+    "#SalsaArtesanal",
+    "#PicanteLovers",
+    "#FoodiesColombia",
+    "#RecetaRapida",
+    "#CocinaEnCasa"
+  ],
+  "mood_musica": "upbeat_latino",
+  "hook_audio": "Los huevos que hacías todos los días... les faltaba esto."
+}

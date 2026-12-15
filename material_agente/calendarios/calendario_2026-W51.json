@@ -1,0 +1,231 @@
+{
+  "semana": "2026-W51",
+  "fecha_inicio": "2026-12-14",
+  "fecha_fin": "2026-12-20",
+  "fecha_generacion": "2026-12-15T11:05:03.582944",
+  "estado": "borrador",
+  "campana_activa": null,
+  "entradas": [
+    {
+      "id": "cal-d2c317",
+      "dia": "lunes",
+      "fecha": "2026-12-14",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "reel",
+      "pilar": "humor_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Reel cómico de 15-20 segundos con texto animado sobre pantalla negra. Hook visual: 'La cara de tu familia cuando les dices que la salsa no pica tanto'. Secuencia de 3 reacciones exageradas ilustradas o con texto tipográfico en pantalla. Cierre: 'Salsas Bestial. No es para todos... pero debería serlo.' Música de fondo latina con ritmo rápido. Sin mostrar producto físico, solo branding tipográfico al final. Pensado para ser compartido en chats de WhatsApp y grupos de amigos.",
+      "material_sugerido": [
+        "agente/crear/reel_humor_reacciones_picante.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-b9c9d6",
+      "dia": "lunes",
+      "fecha": "2026-12-14",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "como_comprar",
+      "objetivo": "ventas",
+      "concepto": "Story con diseño limpio en colores de marca. Texto principal: '¿Ya tienes tu Salsa Tatemada Ahumada? Un solo mensaje y te la llevamos.' CTA directo con sticker de enlace al WhatsApp. Fondo con textura de humo o madera quemada generada digitalmente. Sin foto de producto físico. Incluir el número visible: 573005864523. Tono directo, como recordatorio casual entre amigos.",
+      "material_sugerido": [
+        "agente/crear/story_cta_whatsapp_compra.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-0db684",
+      "dia": "martes",
+      "fecha": "2026-12-15",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "carrusel",
+      "pilar": "educacion_sobre_salsas",
+      "objetivo": "educacion",
+      "concepto": "Carrusel de 5 slides titulado: 'Lo que el ahumado le hace a tu comida (y nadie te explicó)'. Slide 1 - Hook: '¿Por qué una salsa ahumada sabe diferente a todo lo demás?' Slide 2: Qué es el proceso de tatemado y por qué cambia el sabor. Slide 3: Qué comidas se transforman con una salsa ahumada (tacos, carnes, huevos, sopas). Slide 4: La diferencia entre ahumado artificial y ahumado real. Slide 5 - CTA: 'La Tatemada Ahumada de Salsas Bestial. Ya sabes por qué.' Diseño tipográfico oscuro con acentos en color fuego. Sin fotos de producto, todo ilustración y texto. Copy en cada slide máximo 2 líneas.",
+      "material_sugerido": [
+        "agente/crear/carrusel_educacion_ahumado_5slides.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-fa4823",
+      "dia": "miercoles",
+      "fecha": "2026-12-16",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "reel",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "engagement",
+      "concepto": "Reel de receta rápida en 30 segundos. Hook en pantalla: 'Los huevos del desayuno nunca volverán a ser iguales.' Secuencia animada o con texto cinético mostrando: huevos revueltos + aguacate + Salsa Tatemada Ahumada. Cada paso con texto en pantalla, ritmo rápido al estilo TikTok de cocina. No requiere video real de producto, puede ser animación flat design o motion graphics con los ingredientes ilustrados. Cierre con logo Salsas Bestial y texto: 'El secreto era la salsa.' Música trending latinoamericana.",
+      "material_sugerido": [
+        "agente/crear/reel_receta_huevos_ahumados_animado.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-e592de",
+      "dia": "miercoles",
+      "fecha": "2026-12-16",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "comunidad",
+      "concepto": "Story interactiva con encuesta. Texto: '¿Cuántas gotas le echas a tu comida?' Opciones de encuesta: 'Las necesarias' vs 'Todas las que quepan'. Fondo con diseño de llamas o degradado oscuro. Seguimiento en story 2 con el resultado y un mensaje tipo: 'Los de la segunda opción... son los nuestros.' Genera conversación y datos de audiencia para futuras semanas.",
+      "material_sugerido": [
+        "agente/crear/story_encuesta_gotas_picante.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-74852e",
+      "dia": "jueves",
+      "fecha": "2026-12-17",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "behind_the_scenes",
+      "objetivo": "awareness",
+      "concepto": "Post de imagen estática con diseño tipográfico potente. Concepto: mostrar el origen del nombre 'Tatemada'. Imagen generada digitalmente: chiles sobre comal con humo, estilo ilustración artesanal oscura. Copy en la imagen: 'Tatemar no es quemar. Es transformar.' Descripción en caption habla sobre el proceso artesanal de la salsa sin revelar la receta. Tono íntimo, como si el fundador estuviera hablando directamente. Sin bullets en caption.",
+      "material_sugerido": [
+        "agente/crear/post_ilustracion_tatemado_chiles_comal.jpg"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-648a8c",
+      "dia": "jueves",
+      "fecha": "2026-12-17",
+      "hora_publicacion": "20:00",
+      "tipo_contenido": "story",
+      "pilar": "testimonios_y_ugc",
+      "objetivo": "comunidad",
+      "concepto": "Story con diseño de 'pantalla de mensaje de WhatsApp' simulada. Mostrar un testimonio real (o redactado en tono auténtico si no hay UGC disponible) de alguien describiendo cómo usó la salsa. Ejemplo de mensaje: 'Bro le eché la Bestial a un arroz blanco aburrido y quedó mejor que el de mi abuela... no le digan.' Fondo oscuro, tipografía de burbuja de chat. CTA al final: 'Mándanos tu historia 👇' con sticker de DM.",
+      "material_sugerido": [
+        "agente/crear/story_testimonio_chat_whatsapp_simulado.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-d7e61a",
+      "dia": "viernes",
+      "fecha": "2026-12-18",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "lifestyle_y_comunidad",
+      "objetivo": "engagement",
+      "concepto": "Post de imagen con diseño gráfico audaz. Concepto: el picante como identidad cultural latinoamericana. Imagen generada: mesa familiar con comida, ilustración cálida y acogedora, sin mostrar producto. Texto superpuesto en la imagen: 'En Colombia, la comida sin sabor es una falta de respeto.' Caption conecta esto con la filosofía de Salsas Bestial: hacer que cada comida valga la pena. Tono orgulloso y cercano. Pregunta al final del caption para activar comentarios.",
+      "material_sugerido": [
+        "agente/crear/post_ilustracion_mesa_familiar_latina.jpg"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-8d40d1",
+      "dia": "viernes",
+      "fecha": "2026-12-18",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "promociones_y_lanzamientos",
+      "objetivo": "ventas",
+      "concepto": "Story de conversión directa para cierre de semana. Diseño de cuenta regresiva o urgencia suave: 'Este fin de semana es perfecto para pedir la tuya.' Mostrar el nombre del producto: Salsa Tatemada Ahumada con tipografía destacada. Dos CTAs: sticker de enlace a web y texto con número de WhatsApp. Fondo con textura de madera quemada o carbón generada digitalmente. Tono: invitación directa, no presión agresiva.",
+      "material_sugerido": [
+        "agente/crear/story_conversion_finde_semana_cta.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-5ebb76",
+      "dia": "sabado",
+      "fecha": "2026-12-19",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Post estático con diseño retador y gráfico fuerte. Concepto: escala de valentía para echarle salsa a distintas comidas. Ilustración tipo ranking o podio con 5 comidas: desde 'le echo a la carne asada' (nivel básico) hasta 'le echo al sancocho de mi suegra' (nivel leyenda). Diseño divertido, colores de marca. Caption invita a la gente a comentar en qué nivel están. Sin bullets en caption, flujo narrativo natural. Pensado para generar comentarios y etiquetas.",
+      "material_sugerido": [
+        "agente/crear/post_ranking_valentía_salsa_comidas.jpg"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-e72fdc",
+      "dia": "domingo",
+      "fecha": "2026-12-20",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "educacion",
+      "concepto": "Story de cierre de semana con tip rápido de maridaje. Formato: texto animado o diseño estático simple. Mensaje: '¿Caldo de costilla el domingo? Dos gotas de Tatemada Ahumada y ya no es domingo cualquiera.' Fondo cálido, tipografía grande y legible. Sin sticker de venta, solo contenido de valor. Tono cómplice, como el consejo que te da alguien en la cocina familiar. Referencia directa al ritual del almuerzo dominical colombiano.",
+      "material_sugerido": [
+        "agente/crear/story_tip_maridaje_caldo_domingo.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    }
+  ],
+  "notas_estrategia": "Semana sin material visual disponible, por lo que todo el contenido debe ser creado desde cero por el agente (ilustraciones, diseños tipográficos, videos generados o grabados). Sin datos de formato ganador de la semana anterior, se prioriza Reels según las reglas de algoritmo 2026. El engagement del 3.36% es saludable pero con 0 nuevos seguidores, esta semana se enfoca en contenido de alto potencial de compartir (entretenimiento + educación) para ampliar alcance, con al menos 1 pieza clara de conversión/venta. Se alterna entre los pilares: Humor Picante, Educación, Recetas, Behind The Scenes, Retos, Lifestyle y Promociones. Los hooks de los Reels son los más agresivos de la semana. Distribución: Lunes, Miércoles, Jueves, Viernes y Sábado tienen 2 piezas; Martes y Domingo tienen 1-2 piezas. Ningún día supera 4 piezas. Intervalo mínimo de 90 minutos respetado en todos los días con múltiples publicaciones."
+}

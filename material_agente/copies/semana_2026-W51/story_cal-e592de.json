@@ -1,0 +1,17 @@
+{
+  "texto_principal": "¿Cuántas gotas le echas a tu comida?",
+  "texto_secundario": "Sé honesto.",
+  "cta": "Responde la encuesta",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "Opción A: 'Las necesarias' | Opción B: 'Todas las que quepan'"
+  },
+  "descripcion_visual": "Fondo degradado oscuro — negro a rojo quemado, con llamas sutiles animadas en la parte inferior. Texto centrado en blanco, tipografía bold sin serif. El sticker de encuesta de Instagram posicionado en el tercio inferior de la pantalla. Sin filtros sobre el logo si aparece. Ambiente intenso pero limpio, sin elementos decorativos adicionales.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaPicante",
+    "#PicanteLovers",
+    "#ComidaLatina",
+    "#SalsaArtesanal"
+  ]
+}

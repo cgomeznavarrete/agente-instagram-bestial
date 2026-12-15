@@ -1,0 +1,17 @@
+{
+  "texto_principal": "No le digan a mi abuela...",
+  "texto_secundario": "Le eché la Bestial al arroz blanco y ya no volví atrás.",
+  "cta": "Mándanos tu historia por DM 👇",
+  "elemento_interactivo": {
+    "tipo": "pregunta",
+    "contenido": "¿A qué le echaste la Bestial hoy?"
+  },
+  "descripcion_visual": "Fondo negro tipo pantalla de WhatsApp en modo oscuro. El texto aparece dentro de una burbuja de chat verde oscuro (lado derecho, como mensaje enviado), con tipografía sans-serif redondeada imitando la fuente de WhatsApp. Arriba de la burbuja, un nombre genérico tipo 'Carlos M.' con foto de perfil pixelada o con emoji 🌶 en lugar de rostro. Hora del mensaje visible: 11:47 p.m. Efecto sutil de 'leído' con dos palomitas azules. Al final, sticker nativo de Instagram de 'Enviar mensaje' o 'DM' en tono verde lima. Sin filtros sobre elementos de marca.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaPicante",
+    "#Testimonios",
+    "#ComidaLatina",
+    "#PicanteDeVerdad"
+  ]
+}

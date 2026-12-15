@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "ultima_actualizacion": "2026-12-08T03:21:03.891418",
+  "ultima_actualizacion": "2026-12-15T11:08:07.960348",
   "banco_ideas": [
     {
       "id": "idea-4428a483",
@@ -2999,6 +2999,126 @@
       "concepto": "Carrusel de 5 slides titulado 'Lo que pasa cuando le metes Tatemada Ahumada a esto' — cada slide muestra un plato antes y después solo con texto descriptivo, sin edición de imagen. El 'después' siempre termina en la misma frase: 'ya no es lo mismo sin ella'.",
       "notas": "Comunica versatilidad y potencia de sabor sin hacer promesas nutricionales ni médicas. El formato repetitivo del cierre crea un recurso de marca memorable. Genera guardados porque la gente quiere recordar las combinaciones sugeridas.",
       "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-1ba1b60c",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "recetas_y_maridajes",
+      "concepto": "Reel de 20 segundos mostrando 3 usos inesperados de la Salsa Tatemada Ahumada: sobre huevos revueltos al desayuno, mezclada con mayonesa para una salsa especial, y encima de una pizza casera. Sin texto en pantalla, solo el sonido del chisporroteo y una canción de fondo.",
+      "notas": "El contraste de usos no convencionales genera curiosidad y comentarios del tipo '¿en serio funciona en pizza?'. Alto potencial de guardados y compartidos.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-f5aca98e",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "humor_picante",
+      "concepto": "Foto del frasco de Salsas Bestial al lado de una botella de agua o leche con el copy: 'El uno ataca. El otro cura los daños. Tú decides quién manda en tu mesa.' Fondo neutro, iluminación natural.",
+      "notas": "El humor visual sin necesidad de edición compleja genera interacción inmediata. La dinámica de duelo entre productos es un formato probado en redes que genera comentarios y etiquetas.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-fa1badc8",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "educacion_sobre_salsas",
+      "concepto": "Carrusel de 5 slides explicando qué es el proceso de tatemar: qué vegetales se tatemaron para crear la salsa, por qué ese proceso intensifica el sabor, y cómo el ahumado no es lo mismo que lo picante. Lenguaje casual, sin tecnicismos.",
+      "notas": "Educar sobre el proceso artesanal genera autoridad de marca y diferencia el producto de salsas industriales. Alto potencial de guardados por quienes quieren aprender.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-b86af8ad",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "retos_y_pruebas_de_picante",
+      "concepto": "Serie de 5 stories con una encuesta progresiva: '¿Cuántas gotas le echas a tu comida normalmente?' con opciones de 1, 3, 5 o 'yo pongo hasta que se acabe'. Cada respuesta lleva a una siguiente story con una reacción de la marca según la cantidad elegida.",
+      "notas": "Las stories con encuestas interactivas aumentan el alcance orgánico en Instagram. La gamificación del nivel de picante conecta directamente con la identidad de la audiencia.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-f6b62833",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "behind_the_scenes",
+      "concepto": "Reel de 30 segundos mostrando el proceso de elaboración artesanal: las manos preparando los ingredientes, el fuego del tatemado, el frasco llenándose. Sin narración, solo sonidos reales del proceso y texto sobreimpreso al final: 'Esto es lo que hay dentro del frasco.'",
+      "notas": "El contenido detrás de cámaras humaniza la marca y justifica el precio artesanal. Los sonidos reales de cocina tienen altísimo engagement en reels de comida.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-0f5ad536",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "testimonios_y_ugc",
+      "concepto": "Repost o recreación de un mensaje de WhatsApp real de un cliente (con permiso) donde describe su experiencia con la salsa, presentado como captura de pantalla sobre fondo negro con el logo de Salsas Bestial en una esquina.",
+      "notas": "La prueba social en formato de mensaje de WhatsApp es extremadamente familiar para el público latinoamericano. Genera confianza sin parecer publicidad forzada.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-7593719f",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "lifestyle_y_comunidad",
+      "concepto": "Carrusel de 4 slides titulado internamente 'El tipo de persona que usa Salsas Bestial': cada slide describe un perfil — el que cocina los domingos para toda la familia, el que lleva la salsa al trabajo, el que la lleva hasta a restaurantes, el que regala frascos. Ilustrado con situaciones cotidianas y el frasco presente en cada escena.",
+      "notas": "El contenido de identidad ('yo soy ese tipo') genera etiquetas masivas y comentarios de reconocimiento. Crea comunidad alrededor de la marca sin vender directamente.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-a6cce651",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "como_comprar",
+      "concepto": "Reel de 15 segundos en formato de 'así de fácil': mano escribe en WhatsApp, aparece el número, llega el frasco en la puerta, primer uso. Sin voz, solo música y texto sobreimpreso. CTA final: 'El número está en el perfil.'",
+      "notas": "Eliminar la fricción del proceso de compra es la conversión más directa posible. Un reel corto y claro sobre cómo comprar vía WhatsApp puede generar ventas inmediatas el mismo día de publicación.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-a0b3c2f4",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "beneficios_del_producto",
+      "concepto": "Foto close-up de la textura de la salsa cayendo desde una cuchara — detalle del color, la consistencia, el brillo. Copy enfocado en el proceso artesanal y la diferencia sensorial con salsas de supermercado. Sin bullets, solo párrafo conversacional.",
+      "notas": "Las fotos de textura de alimentos tienen altísimo engagement entre foodies. Muestra el producto sin mostrar el frasco, generando curiosidad sobre qué es exactamente.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-44df4da7",
+      "fecha_generacion": "2026-12-15",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "promociones_y_lanzamientos",
+      "concepto": "Secuencia de 3 stories tipo cuenta regresiva para una promoción o disponibilidad limitada: primera story con solo '48 horas', segunda con una foto del frasco sin texto, tercera con el precio y el link directo a WhatsApp. Diseño minimalista, sin saturar con información.",
+      "notas": "La urgencia fragmentada en tres stories obliga a seguir la secuencia y aumenta la tensión de compra. El minimalismo en diseño contrasta con el ruido visual típico de promociones y llama más la atención.",
+      "prioridad": "alta",
       "usado": false,
       "fecha_uso": null
     }

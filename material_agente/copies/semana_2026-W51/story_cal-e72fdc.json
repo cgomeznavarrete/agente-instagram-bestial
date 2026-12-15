@@ -1,0 +1,17 @@
+{
+  "texto_principal": "Caldo de costilla sin Tatemada... ¿pa' qué?",
+  "texto_secundario": "Dos gotas. Solo dos. El domingo cambia.",
+  "cta": "Responde: ¿cómo quedó el tuyo?",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "¿Le pones salsa al caldo? | Siempre 🔥 / Nunca (error)"
+  },
+  "descripcion_visual": "Fondo en tono terracota cálido o amarillo mostaza apagado, textura que evoque una cocina de casa. Tipografía grande, sans-serif bold, blanca o crema, centrada. El frasco de Tatemada Ahumada aparece en la esquina inferior como elemento de apoyo — sin filtros, sin modificaciones. Sensación de nota escrita a mano pero con diseño limpio. Sin logos de venta ni precios. Iluminación cálida que recuerde el mediodía del domingo.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#AlmuerzoDominical",
+    "#SalsaArtesanal",
+    "#ComidaColombiana"
+  ]
+}

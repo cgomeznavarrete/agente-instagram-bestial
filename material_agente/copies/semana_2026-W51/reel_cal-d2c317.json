@@ -1,0 +1,41 @@
+{
+  "hook": "La salsa no pica tanto...",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Pantalla negra total. Texto blanco aparece letra por letra, como si alguien lo estuviera escribiendo en tiempo real.",
+      "texto_pantalla": "\"La salsa no pica tanto\""
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Corte abrupto. Tipografía gigante, temblorosa, color rojo sobre negro. Simula la reacción #1 con texto animado que vibra en pantalla.",
+      "texto_pantalla": "Tu mamá: 👁️👄👁️ ... (silencio)"
+    },
+    {
+      "segundo": "8-20",
+      "visual": "Dos cortes rápidos, uno tras otro, con cambio de fuente en cada reacción para diferenciar los personajes. Música sube de volumen. Texto entra desde los bordes como golpe.",
+      "texto_pantalla": "Tu abuela: 'Ay no mijo, esto es veneno' — Tu cuñado (el que se las da de macho): *sale corriendo al baño sin decir nada*"
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Pantalla negra limpia. Logo tipográfico de Salsas Bestial aparece centrado con entrada suave. Debajo, el tagline del cierre en letra más pequeña pero contundente.",
+      "texto_pantalla": "Salsas Bestial. No es para todos... pero debería serlo."
+    }
+  ],
+  "caption": "Le dijiste que no picaba, ¿verdad? Clásico error de los valientes. 🌶️",
+  "cta": "Pídela aquí → https://wa.me/573005864523 — ¿A quién le mandarías este video ahorita mismo?",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaPicante",
+    "#HumorLatino",
+    "#ComidaLatina",
+    "#PicanteLevel100",
+    "#SalsaArtesanal",
+    "#RetoDelPicante",
+    "#FamiliaLatina",
+    "#SalsaTatemada",
+    "#NoEsParaTodos"
+  ],
+  "mood_musica": "humor",
+  "hook_audio": "Le dije que la salsa no picaba tanto... y aquí están las pruebas."
+}

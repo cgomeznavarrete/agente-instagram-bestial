@@ -1,0 +1,53 @@
+{
+  "caption_principal": "El ahumado no es solo sabor. Es química, es fuego, es memoria. Desliza → y entiende por qué hay salsas que se sienten diferentes desde el primer mordisco.",
+  "cta_caption": "La Tatemada Ahumada ya está disponible — link en bio o escríbenos directo. ¿Tú con qué comida la probarías primero?",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#AhumadoReal",
+    "#SalsaPicante",
+    "#CocinaLatina",
+    "#FoodLovers",
+    "#TatemadoAhumado",
+    "#SaborBestial",
+    "#SalsaArtesanal",
+    "#PicanteDeVerdad"
+  ],
+  "slides": [
+    {
+      "numero": 1,
+      "titulo": "¿Por qué una salsa ahumada sabe diferente a todo lo demás?",
+      "subtitulo": "No es magia. Es fuego.",
+      "descripcion_visual": "Fondo negro profundo con una ilustración minimalista de llamas en degradado naranja-rojo en la parte inferior. El título en tipografía bold blanca, grande, centrado. El subtítulo en color naranja fuego debajo. Sensación de calor contenido, oscuro y dramático.",
+      "tipo": "portada"
+    },
+    {
+      "numero": 2,
+      "titulo": "Tatemar = exponer el chile directo al fuego hasta que su piel se quema.",
+      "subtitulo": "Ese quemado activa azúcares, profundiza el picante y crea capas de sabor que ningún proceso industrial puede copiar.",
+      "descripcion_visual": "Fondo carbón oscuro con ilustración de un chile sobre brasas, líneas de humo blanco que suben. Tipografía blanca para el título, el subtítulo en gris claro más pequeño. Un detalle de llama en naranja en la esquina inferior izquierda como acento visual.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 3,
+      "titulo": "Tacos, carnes, huevos, sopas.",
+      "subtitulo": "Una salsa ahumada no acompaña — transforma. Lo que antes era plano, ahora tiene fondo.",
+      "descripcion_visual": "Fondo negro con cuatro ilustraciones simples en estilo línea blanca: un taco, un corte de carne, un huevo estrellado y un tazón de sopa. Cada uno con un acento de color fuego. El título grande arriba, el subtítulo abajo en tipografía más delgada. Layout en cuadrícula 2x2.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 4,
+      "titulo": "Ahumado artificial: extracto en botella. Ahumado real: horas, fuego y paciencia.",
+      "subtitulo": "Tu lengua sabe la diferencia aunque tu cabeza no lo sepa todavía.",
+      "descripcion_visual": "Slide dividido en dos mitades verticales. Izquierda: fondo gris apagado con ícono de botella genérica y texto 'ARTIFICIAL' en tipografía fría. Derecha: fondo negro con ícono de llama y madera, texto 'REAL' en naranja fuego bold. Una línea divisoria en rojo en el centro.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 5,
+      "titulo": "La Tatemada Ahumada de Salsas Bestial.",
+      "subtitulo": "Ya sabes por qué. 🔥",
+      "descripcion_visual": "Fondo negro total con el nombre 'SALSAS BESTIAL' en tipografía grande blanca centrada. Debajo, 'La Tatemada Ahumada' en naranja fuego bold. Una línea de brasa o ascua ilustrada recorre la parte inferior del slide. Sin foto de producto — solo logotipo de marca y el texto como protagonista absoluto. Máximo impacto tipográfico.",
+      "tipo": "cta"
+    }
+  ]
+}

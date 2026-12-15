@@ -1,38 +1,38 @@
 {
-  "semana": "2026-W50",
-  "fecha_inicio": "2026-12-07",
-  "fecha_fin": "2026-12-13",
-  "fecha_generacion": "2026-12-08T03:18:01.764152",
+  "semana": "2026-W51",
+  "fecha_inicio": "2026-12-14",
+  "fecha_fin": "2026-12-20",
+  "fecha_generacion": "2026-12-15T11:05:03.582944",
   "estado": "borrador",
   "campana_activa": null,
   "entradas": [
     {
-      "id": "cal-445db6",
+      "id": "cal-d2c317",
       "dia": "lunes",
-      "fecha": "2026-12-07",
-      "hora_publicacion": "19:00",
+      "fecha": "2026-12-14",
+      "hora_publicacion": "12:00",
       "tipo_contenido": "reel",
-      "pilar": "retos_y_pruebas_de_picante",
-      "objetivo": "awareness",
-      "concepto": "Reel de apertura de semana. Video animado con tipografía cinética sobre fondo negro. Hook de voz en off (texto generado): '¿Cuántas salsas has probado que te hicieron arrepentir... y pedir más?' Transición rápida al nombre de la salsa Tatemada Ahumada escrito letra por letra con sonido de chispa. Cierre con CTA: 'El link está en bio. Ya sabes qué hacer.' Duración sugerida: 15-18 segundos. Ritmo acelerado, cortes en beat. Sin producto físico en pantalla, todo tipografía y color de marca. Copy del caption: 'Hay salsas que pican. Y hay salsas que te cambian el paladar para siempre... La Tatemada Ahumada es de las segundas. 🔥 Link en bio.'",
+      "pilar": "humor_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Reel cómico de 15-20 segundos con texto animado sobre pantalla negra. Hook visual: 'La cara de tu familia cuando les dices que la salsa no pica tanto'. Secuencia de 3 reacciones exageradas ilustradas o con texto tipográfico en pantalla. Cierre: 'Salsas Bestial. No es para todos... pero debería serlo.' Música de fondo latina con ritmo rápido. Sin mostrar producto físico, solo branding tipográfico al final. Pensado para ser compartido en chats de WhatsApp y grupos de amigos.",
       "material_sugerido": [
-        "agente/generado/reel_tipografia_hook_lunes.mp4"
+        "agente/crear/reel_humor_reacciones_picante.mp4"
       ],
       "contenido_copy": {
-        "hook": "¿Cuántas salsas has probado que te hicieron arrepentir... y pedir más?",
-        "cuerpo": "Hay salsas que pican. Y hay salsas que te reconfiguran el paladar para siempre... La Tatemada Ahumada es de las segundas — y una vez que la pruebas, no hay vuelta atrás. ¿A quién le mandarías una de estas?",
-        "cta": "Pídela aquí → https://wa.me/573005864523 | ¿A quién le mandarías una de estas?",
+        "hook": "La salsa no pica tanto...",
+        "cuerpo": "Le dijiste que no picaba, ¿verdad? Clásico error de los valientes. 🌶️",
+        "cta": "Pídela aquí → https://wa.me/573005864523 — ¿A quién le mandarías este video ahorita mismo?",
         "hashtags": [
           "#SalsasBestial",
-          "#TatemadaAhumada",
           "#SalsaPicante",
-          "#PicanteLatino",
-          "#SalsaArtesanal",
-          "#RetoDePicante",
+          "#HumorLatino",
           "#ComidaLatina",
-          "#SalsaLovers",
-          "#Foodie",
-          "#PicanteReal"
+          "#PicanteLevel100",
+          "#SalsaArtesanal",
+          "#RetoDelPicante",
+          "#FamiliaLatina",
+          "#SalsaTatemada",
+          "#NoEsParaTodos"
         ],
         "hashtags_cantidad": 10
       },
@@ -44,21 +44,21 @@
       "publicacion_id": null
     },
     {
-      "id": "cal-ae83e1",
+      "id": "cal-b9c9d6",
       "dia": "lunes",
-      "fecha": "2026-12-07",
-      "hora_publicacion": "20:30",
+      "fecha": "2026-12-14",
+      "hora_publicacion": "19:00",
       "tipo_contenido": "story",
-      "pilar": "humor_picante",
-      "objetivo": "entretenimiento",
-      "concepto": "Story con plantilla de texto estilo meme colombiano. Fondo color de marca. Texto: 'POV: Le prestas la salsa a tu tío en la parranda y se la echa a TODO.' Segunda story de seguimiento: 'Eso es lo que hace la Tatemada Ahumada. No discrimina platos. 😅' Incluye sticker de encuesta: '¿Eres de los que comparten la salsa o la escondes?' Opción A: La comparto (soy generoso) / Opción B: Ni de chiste (es mía). Objetivo: interacción rápida y datos de audiencia.",
+      "pilar": "como_comprar",
+      "objetivo": "ventas",
+      "concepto": "Story con diseño limpio en colores de marca. Texto principal: '¿Ya tienes tu Salsa Tatemada Ahumada? Un solo mensaje y te la llevamos.' CTA directo con sticker de enlace al WhatsApp. Fondo con textura de humo o madera quemada generada digitalmente. Sin foto de producto físico. Incluir el número visible: 573005864523. Tono directo, como recordatorio casual entre amigos.",
       "material_sugerido": [
-        "agente/generado/story_meme_tio_parranda.png"
+        "agente/crear/story_cta_whatsapp_compra.png"
       ],
       "contenido_copy": {
         "hook": "",
         "cuerpo": "",
-        "cta": "Responde la encuesta — sabemos quién eres",
+        "cta": "Toca el enlace y escríbenos por WhatsApp ahora",
         "hashtags": [],
         "hashtags_cantidad": 0
       },
@@ -70,42 +70,16 @@
       "publicacion_id": null
     },
     {
-      "id": "cal-eed725",
+      "id": "cal-0db684",
       "dia": "martes",
-      "fecha": "2026-12-08",
-      "hora_publicacion": "12:00",
-      "tipo_contenido": "story",
-      "pilar": "behind_the_scenes",
-      "objetivo": "comunidad",
-      "concepto": "Story de texto puro, estilo mensaje de WhatsApp, fondo oscuro con tipografía informal. Texto: 'Martes de producción. Cada frasco de Tatemada Ahumada pasa por un proceso que no se apresura. El ahumado toma su tiempo — igual que el buen sabor.' Segunda story: pregunta abierta con sticker de caja de respuestas: '¿Qué comida de tu infancia mejoraría con una salsa así?' Humaniza la marca sin necesitar fotos reales.",
-      "material_sugerido": [
-        "agente/generado/story_texto_bts_martes.png"
-      ],
-      "contenido_copy": {
-        "hook": "",
-        "cuerpo": "",
-        "cta": "Responde abajo 👇",
-        "hashtags": [],
-        "hashtags_cantidad": 0
-      },
-      "brief_capcut_path": null,
-      "video_generado_path": null,
-      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
-      "imagenes_carrusel_paths": [],
-      "estado": "generado",
-      "publicacion_id": null
-    },
-    {
-      "id": "cal-6eb248",
-      "dia": "miercoles",
-      "fecha": "2026-12-09",
-      "hora_publicacion": "12:00",
+      "fecha": "2026-12-15",
+      "hora_publicacion": "19:00",
       "tipo_contenido": "carrusel",
       "pilar": "educacion_sobre_salsas",
       "objetivo": "educacion",
-      "concepto": "Carrusel de 6 slides diseñado con tipografía y gráficos ilustrativos (sin fotos de producto real). Título slide 1: 'Por qué una salsa tatemada sabe diferente a todo lo que has probado.' Slide 2: Qué significa tatemar — proceso de asar directo al fuego hasta quemar ligeramente. Slide 3: Por qué el ahumado cambia la química del sabor (explicación simple, sin tecnicismos). Slide 4: Qué alimentos se potencian con este perfil de sabor (tacos, carnes, huevos, sopas). Slide 5: La diferencia entre picante de salsa industrial vs. picante artesanal. Slide 6 (CTA): 'Ya sabes la teoría. Ahora pruébala. WhatsApp en bio.' Copy caption: 'La mayoría compra salsa sin saber qué está comprando. Esto es lo que cambia cuando entiendes el proceso... 👇 Desliza.'",
+      "concepto": "Carrusel de 5 slides titulado: 'Lo que el ahumado le hace a tu comida (y nadie te explicó)'. Slide 1 - Hook: '¿Por qué una salsa ahumada sabe diferente a todo lo demás?' Slide 2: Qué es el proceso de tatemado y por qué cambia el sabor. Slide 3: Qué comidas se transforman con una salsa ahumada (tacos, carnes, huevos, sopas). Slide 4: La diferencia entre ahumado artificial y ahumado real. Slide 5 - CTA: 'La Tatemada Ahumada de Salsas Bestial. Ya sabes por qué.' Diseño tipográfico oscuro con acentos en color fuego. Sin fotos de producto, todo ilustración y texto. Copy en cada slide máximo 2 líneas.",
       "material_sugerido": [
-        "agente/generado/carrusel_educacion_tatemado_6slides.pdf"
+        "agente/crear/carrusel_educacion_ahumado_5slides.png"
       ],
       "contenido_copy": {
         "hook": "",
@@ -114,78 +88,13 @@
         "hashtags": [
           "#SalsasBestial",
           "#SalsaTatemada",
-          "#PicanteArtesanal",
-          "#Tatemar",
-          "#SalsaAhumada",
-          "#CocinaLatina",
-          "#SalsasMexicanas",
-          "#FoodLovers",
-          "#PicanteReal",
-          "#ArtesanalEsMejor",
-          "#SaborProfundo",
-          "#CocinaEnCasa"
-        ],
-        "hashtags_cantidad": 12
-      },
-      "brief_capcut_path": null,
-      "video_generado_path": null,
-      "imagen_compuesta_path": null,
-      "imagenes_carrusel_paths": [],
-      "estado": "generado",
-      "publicacion_id": null
-    },
-    {
-      "id": "cal-e5e56d",
-      "dia": "miercoles",
-      "fecha": "2026-12-09",
-      "hora_publicacion": "19:00",
-      "tipo_contenido": "story",
-      "pilar": "testimonios_y_ugc",
-      "objetivo": "comunidad",
-      "concepto": "Story de solicitud de UGC. Diseño limpio con texto: '¿Ya probaste la Tatemada Ahumada? Etiquétanos en tu foto o video y la compartimos aquí.' Sticker de cuenta regresiva a viernes (día de publicación de testimonios). Segunda story: '¿Cuál fue tu reacción la primera vez que la probaste?' con sticker de slider de emoji de fuego. Construye base de testimonios orgánicos para semanas futuras.",
-      "material_sugerido": [
-        "agente/generado/story_solicitud_ugc_miercoles.png"
-      ],
-      "contenido_copy": {
-        "hook": "",
-        "cuerpo": "",
-        "cta": "Responde esta story con tu foto o video",
-        "hashtags": [],
-        "hashtags_cantidad": 0
-      },
-      "brief_capcut_path": null,
-      "video_generado_path": null,
-      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
-      "imagenes_carrusel_paths": [],
-      "estado": "generado",
-      "publicacion_id": null
-    },
-    {
-      "id": "cal-43e6d1",
-      "dia": "jueves",
-      "fecha": "2026-12-10",
-      "hora_publicacion": "19:00",
-      "tipo_contenido": "reel",
-      "pilar": "recetas_y_maridajes",
-      "objetivo": "engagement",
-      "concepto": "Reel de receta express animada — ilustración o motion graphics estilo flat design latinoamericano. Receta: Huevos pericos con Tatemada Ahumada (desayuno colombiano clásico elevado). Hook de texto en pantalla: 'El desayuno que hacías mal toda la vida.' Pasos en cortes rápidos ilustrados: tomate, cebolla, huevo, y el toque final — la salsa. Texto final: 'Dos cucharadas. Eso es todo lo que le faltaba.' Duración: 20-25 segundos. Música: ritmo tropical moderno sin copyright. Copy caption: 'Los pericos del domingo nunca van a ser los mismos. La receta completa está en el video — y el ingrediente que faltaba, en bio.'",
-      "material_sugerido": [
-        "agente/generado/reel_receta_pericos_animado.mp4"
-      ],
-      "contenido_copy": {
-        "hook": "El desayuno que hacías mal toda la vida.",
-        "cuerpo": "Los pericos del domingo nunca van a ser los mismos. La receta está en el video — y el ingrediente que faltaba, en bio. 🍳\n\n¿Tú con qué más la combinarías?",
-        "cta": "Pídela aquí → https://wa.me/573005864523",
-        "hashtags": [
-          "#SalsasBestial",
-          "#TatemadaAhumada",
-          "#HuevosPericos",
-          "#RecetasColombianas",
-          "#DesayunoColombiano",
+          "#AhumadoReal",
           "#SalsaPicante",
-          "#FoodiesColombia",
-          "#RecetasExpress",
           "#CocinaLatina",
+          "#FoodLovers",
+          "#TatemadoAhumado",
+          "#SaborBestial",
+          "#SalsaArtesanal",
           "#PicanteDeVerdad"
         ],
         "hashtags_cantidad": 10
@@ -198,21 +107,58 @@
       "publicacion_id": null
     },
     {
-      "id": "cal-c41c6a",
-      "dia": "jueves",
-      "fecha": "2026-12-10",
-      "hora_publicacion": "20:30",
-      "tipo_contenido": "story",
-      "pilar": "lifestyle_y_comunidad",
-      "objetivo": "comunidad",
-      "concepto": "Story interactiva de trivia rápida. Fondo de color con pregunta: '¿Cuántos tipos de chiles se pueden usar para hacer una salsa tatemada?' Opciones: A) Solo 1 / B) Entre 3 y 5 / C) Más de 10. Respuesta en segunda story: 'La respuesta es C — y nosotros sabemos cuáles combinan mejor para la Tatemada Ahumada 👊' Cierre: 'Síguenos para aprender más de lo que nadie te cuenta sobre salsas.' Genera interacción sin necesitar material visual complejo.",
+      "id": "cal-fa4823",
+      "dia": "miercoles",
+      "fecha": "2026-12-16",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "reel",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "engagement",
+      "concepto": "Reel de receta rápida en 30 segundos. Hook en pantalla: 'Los huevos del desayuno nunca volverán a ser iguales.' Secuencia animada o con texto cinético mostrando: huevos revueltos + aguacate + Salsa Tatemada Ahumada. Cada paso con texto en pantalla, ritmo rápido al estilo TikTok de cocina. No requiere video real de producto, puede ser animación flat design o motion graphics con los ingredientes ilustrados. Cierre con logo Salsas Bestial y texto: 'El secreto era la salsa.' Música trending latinoamericana.",
       "material_sugerido": [
-        "agente/generado/story_trivia_chiles_jueves.png"
+        "agente/crear/reel_receta_huevos_ahumados_animado.mp4"
+      ],
+      "contenido_copy": {
+        "hook": "Los huevos del desayuno nunca volverán a ser iguales.",
+        "cuerpo": "El desayuno que hacías todos los días — y nunca había llegado a su nivel. La diferencia estaba en un frasco. ¿Tú con qué la combinarías?",
+        "cta": "Pídela aquí → https://wa.me/573005864523",
+        "hashtags": [
+          "#SalsasBestial",
+          "#SalsaTatemada",
+          "#RecetasConPicante",
+          "#HuevosRevueltos",
+          "#DesayunoLatino",
+          "#SalsaArtesanal",
+          "#PicanteLovers",
+          "#FoodiesColombia",
+          "#RecetaRapida",
+          "#CocinaEnCasa"
+        ],
+        "hashtags_cantidad": 10
+      },
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "generado",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-e592de",
+      "dia": "miercoles",
+      "fecha": "2026-12-16",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "comunidad",
+      "concepto": "Story interactiva con encuesta. Texto: '¿Cuántas gotas le echas a tu comida?' Opciones de encuesta: 'Las necesarias' vs 'Todas las que quepan'. Fondo con diseño de llamas o degradado oscuro. Seguimiento en story 2 con el resultado y un mensaje tipo: 'Los de la segunda opción... son los nuestros.' Genera conversación y datos de audiencia para futuras semanas.",
+      "material_sugerido": [
+        "agente/crear/story_encuesta_gotas_picante.png"
       ],
       "contenido_copy": {
         "hook": "",
         "cuerpo": "",
-        "cta": "Toca tu respuesta 👇",
+        "cta": "Responde la encuesta",
         "hashtags": [],
         "hashtags_cantidad": 0
       },
@@ -224,99 +170,201 @@
       "publicacion_id": null
     },
     {
-      "id": "cal-de6415",
-      "dia": "viernes",
-      "fecha": "2026-12-11",
+      "id": "cal-74852e",
+      "dia": "jueves",
+      "fecha": "2026-12-17",
       "hora_publicacion": "12:00",
       "tipo_contenido": "post",
-      "pilar": "humor_picante",
-      "objetivo": "entretenimiento",
-      "concepto": "Post estático de diseño tipográfico. Frase central en tipografía bold sobre fondo de color de marca: 'El que dice que no le gusta el picante... nunca ha probado la salsa correcta.' Subtexto pequeño debajo: 'Salsas Bestial. Para los que ya saben — y para los que están a punto de descubrir.' Sin producto en imagen, puro texto con identidad visual fuerte. Copy caption: 'Se los decimos con respeto y con cariño. Pero se los decimos. ¿A quién le mandas esto hoy? 😏'",
+      "pilar": "behind_the_scenes",
+      "objetivo": "awareness",
+      "concepto": "Post de imagen estática con diseño tipográfico potente. Concepto: mostrar el origen del nombre 'Tatemada'. Imagen generada digitalmente: chiles sobre comal con humo, estilo ilustración artesanal oscura. Copy en la imagen: 'Tatemar no es quemar. Es transformar.' Descripción en caption habla sobre el proceso artesanal de la salsa sin revelar la receta. Tono íntimo, como si el fundador estuviera hablando directamente. Sin bullets en caption.",
       "material_sugerido": [
-        "agente/generado/post_frase_humor_viernes.png"
+        "agente/crear/post_ilustracion_tatemado_chiles_comal.jpg"
       ],
       "contenido_copy": {
-        "hook": "El que dice que no le gusta el picante... nunca ha probado la salsa correcta.",
-        "cuerpo": "No es prejuicio. Es experiencia. Hay gente que se perdió años de sabor por una salsa mediocre que no merecía su paladar — y eso no se lo deseamos a nadie. La Tatemada Ahumada existe exactamente para eso: para cambiar la historia.",
-        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿A quién le mandas esto hoy? Etiquétalo en los comentarios 😏",
+        "hook": "Tatemar no es quemar. Es la diferencia entre una salsa y una experiencia.",
+        "cuerpo": "Hay un momento — justo cuando el chile toca el comal caliente y empieza a soltar ese humo — donde algo cambia. No es magia, es técnica de toda la vida. Eso que hueles en la Tatemada Ahumada no se logra en una olla industrial ni con saborizantes... se gana con paciencia y fuego directo. Así empezó todo esto.",
+        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿Cuándo fue la última vez que una salsa te hizo cerrar los ojos al probarla?",
+        "hashtags": [
+          "#SalsasBestial",
+          "#TatemadaAhumada",
+          "#BestialDeSabor",
+          "#SalsaBestial",
+          "#HechoConFuego",
+          "#SalsaArtesanal",
+          "#ChilesAsados",
+          "#SalsaPicante",
+          "#ProcesoArtesanal",
+          "#CocinaMexicana",
+          "#SaborAutentico",
+          "#FoodiesLatinos",
+          "#PicanteDeVerdad",
+          "#CocinaEnCasa",
+          "#SalsasCaseras",
+          "#AhumadoNatural",
+          "#FoodLovers",
+          "#RecetasConSalsa",
+          "#CulturaFoodie",
+          "#GastronomiaColombia",
+          "#SalsaHotSauce",
+          "#ArtesanoDelSabor",
+          "#ComidaReal",
+          "#PicanteCultural",
+          "#SalsaQueEnamora"
+        ],
+        "hashtags_cantidad": 25
+      },
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
+      "imagenes_carrusel_paths": [],
+      "estado": "generado",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-648a8c",
+      "dia": "jueves",
+      "fecha": "2026-12-17",
+      "hora_publicacion": "20:00",
+      "tipo_contenido": "story",
+      "pilar": "testimonios_y_ugc",
+      "objetivo": "comunidad",
+      "concepto": "Story con diseño de 'pantalla de mensaje de WhatsApp' simulada. Mostrar un testimonio real (o redactado en tono auténtico si no hay UGC disponible) de alguien describiendo cómo usó la salsa. Ejemplo de mensaje: 'Bro le eché la Bestial a un arroz blanco aburrido y quedó mejor que el de mi abuela... no le digan.' Fondo oscuro, tipografía de burbuja de chat. CTA al final: 'Mándanos tu historia 👇' con sticker de DM.",
+      "material_sugerido": [
+        "agente/crear/story_testimonio_chat_whatsapp_simulado.png"
+      ],
+      "contenido_copy": {
+        "hook": "",
+        "cuerpo": "",
+        "cta": "Mándanos tu historia por DM 👇",
+        "hashtags": [],
+        "hashtags_cantidad": 0
+      },
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
+      "imagenes_carrusel_paths": [],
+      "estado": "generado",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-d7e61a",
+      "dia": "viernes",
+      "fecha": "2026-12-18",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "lifestyle_y_comunidad",
+      "objetivo": "engagement",
+      "concepto": "Post de imagen con diseño gráfico audaz. Concepto: el picante como identidad cultural latinoamericana. Imagen generada: mesa familiar con comida, ilustración cálida y acogedora, sin mostrar producto. Texto superpuesto en la imagen: 'En Colombia, la comida sin sabor es una falta de respeto.' Caption conecta esto con la filosofía de Salsas Bestial: hacer que cada comida valga la pena. Tono orgulloso y cercano. Pregunta al final del caption para activar comentarios.",
+      "material_sugerido": [
+        "agente/crear/post_ilustracion_mesa_familiar_latina.jpg"
+      ],
+      "contenido_copy": {
+        "hook": "La comida sin sabor no es comida. Es tristeza en un plato.",
+        "cuerpo": "En Colombia crecimos así — con la olla hirviendo, la familia alrededor y ese algo que hacía que todo supiera a hogar. Ese algo no era suerte. Era intención. Era no conformarse con lo insípido. Bestial nació de eso exactamente: de creer que cada comida merece ser recordada.",
+        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿Cuál es ese plato colombiano que NUNCA falla en tu familia?",
+        "hashtags": [
+          "#SalsasBestial",
+          "#BestialSauce",
+          "#PicantesBestial",
+          "#SalsaTatemada",
+          "#SaborBestial",
+          "#CocinaColombiana",
+          "#ComidaLatina",
+          "#SalsaPicante",
+          "#FoodiesLatam",
+          "#CulturaGastronómica",
+          "#SaboresAuténticos",
+          "#PicanteLovers",
+          "#ArtesanalColombia",
+          "#GastronomiaColombia",
+          "#ComidaCasera",
+          "#FoodCommunity",
+          "#RecetasColombianas",
+          "#SalsaArtesanal",
+          "#MesaColombiana",
+          "#FoodieColombia",
+          "#SaborLatino",
+          "#ComidaConAlma",
+          "#PicanteNacional"
+        ],
+        "hashtags_cantidad": 23
+      },
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
+      "imagenes_carrusel_paths": [],
+      "estado": "generado",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-8d40d1",
+      "dia": "viernes",
+      "fecha": "2026-12-18",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "promociones_y_lanzamientos",
+      "objetivo": "ventas",
+      "concepto": "Story de conversión directa para cierre de semana. Diseño de cuenta regresiva o urgencia suave: 'Este fin de semana es perfecto para pedir la tuya.' Mostrar el nombre del producto: Salsa Tatemada Ahumada con tipografía destacada. Dos CTAs: sticker de enlace a web y texto con número de WhatsApp. Fondo con textura de madera quemada o carbón generada digitalmente. Tono: invitación directa, no presión agresiva.",
+      "material_sugerido": [
+        "agente/crear/story_conversion_finde_semana_cta.png"
+      ],
+      "contenido_copy": {
+        "hook": "",
+        "cuerpo": "",
+        "cta": "Enlace en bio o escríbenos al WhatsApp: wa.me/573005864523",
+        "hashtags": [],
+        "hashtags_cantidad": 0
+      },
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
+      "imagenes_carrusel_paths": [],
+      "estado": "generado",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-5ebb76",
+      "dia": "sabado",
+      "fecha": "2026-12-19",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Post estático con diseño retador y gráfico fuerte. Concepto: escala de valentía para echarle salsa a distintas comidas. Ilustración tipo ranking o podio con 5 comidas: desde 'le echo a la carne asada' (nivel básico) hasta 'le echo al sancocho de mi suegra' (nivel leyenda). Diseño divertido, colores de marca. Caption invita a la gente a comentar en qué nivel están. Sin bullets en caption, flujo narrativo natural. Pensado para generar comentarios y etiquetas.",
+      "material_sugerido": [
+        "agente/crear/post_ranking_valentía_salsa_comidas.jpg"
+      ],
+      "contenido_copy": {
+        "hook": "Echarle salsa al sancocho de tu suegra es un acto de fe.",
+        "cuerpo": "Hay niveles en esto. No es lo mismo bañarle la carne asada del domingo — eso lo hace cualquiera — que llegar a la olla sagrada de alguien que lleva 30 años cocinando igual. Cada nivel dice algo de ti. Y el nivel leyenda... ese no se declara, se demuestra.",
+        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿En qué nivel del ranking estás tú? Comenta el número y etiqueta al que crees que llega al 5. 🌶",
         "hashtags": [
           "#SalsasBestial",
           "#BestialTatemada",
           "#SalsaArtesanal",
-          "#PicanteBestial",
-          "#SaboresBestiales",
+          "#RetoBestial",
+          "#EscalaBestial",
           "#SalsaPicante",
+          "#RetoPicante",
           "#ComidaPicante",
-          "#AmaElPicante",
-          "#SalsaAhumada",
-          "#FoodiesLatinos",
-          "#CocinaLatina",
-          "#PicanteDeVerdad",
-          "#SalsaArtesanalColombia",
-          "#HotSauceLovers",
-          "#AmantesDelPicante",
-          "#Colombia",
-          "#ComidaColombia",
-          "#RecetasCaseras",
-          "#SaborAuthentico",
-          "#GastronomiaLatina",
-          "#FoodPhotography",
-          "#FoodLover",
-          "#Foodie",
-          "#SalsasHot",
-          "#PicanteLovers"
-        ],
-        "hashtags_cantidad": 25
-      },
-      "brief_capcut_path": null,
-      "video_generado_path": null,
-      "imagen_compuesta_path": "/home/runner/work/agente-instagram-bestial/agente-instagram-bestial/referencia_producto/salsa_tatemada_completa.jpg",
-      "imagenes_carrusel_paths": [],
-      "estado": "generado",
-      "publicacion_id": null
-    },
-    {
-      "id": "cal-9221e6",
-      "dia": "viernes",
-      "fecha": "2026-12-11",
-      "hora_publicacion": "19:00",
-      "tipo_contenido": "post",
-      "pilar": "beneficios_del_producto",
-      "objetivo": "awareness",
-      "concepto": "Post estático con diseño de lista visual estilo infográfico minimalista — sin bullets en caption. Diseño muestra tres íconos ilustrados con texto corto: 1) Ingredientes naturales sin conservantes artificiales. 2) Proceso artesanal — cada lote hecho a mano. 3) Sabor que funciona en cualquier comida — desde el desayuno hasta la cena. Fondo oscuro, tipografía blanca, acento en color de marca. Copy caption: 'No es solo salsa. Es el resultado de no conformarse con lo que ya existía en el mercado. La Tatemada Ahumada — hecha para paladares que exigen más.'",
-      "material_sugerido": [
-        "agente/generado/post_beneficios_infografico_viernes.png"
-      ],
-      "contenido_copy": {
-        "hook": "La mayoría de salsas que compras en el súper llevan más laboratorio que cocina.",
-        "cuerpo": "La Tatemada Ahumada no nació de una fórmula — nació de no aguantar más lo que había. Ingredientes reales, proceso artesanal, y un sabor que le entra bien al huevo del desayuno igual que a la carne del domingo. Eso es lo que pasa cuando alguien se niega a conformarse.",
-        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿Con qué plato de tu semana la estrenarías primero?",
-        "hashtags": [
-          "#SalsasBestial",
-          "#TatemadaAhumada",
-          "#BestialLovers",
-          "#SaborBestial",
-          "#HechoBestial",
-          "#SalsaArtesanal",
-          "#SalsaPicante",
-          "#ComidaLatina",
-          "#PicanteAddict",
+          "#AmoElPicante",
           "#SalsaCasera",
-          "#IngredientesNaturales",
-          "#FoodLovers",
-          "#RecetasConSalsa",
-          "#GastronomiaColombiana",
-          "#ArtesanalDeVerdad",
-          "#SalsaHot",
-          "#CocinaEnCasa",
-          "#SaborAutentico",
-          "#FoodiesColombia",
-          "#Foodstagram",
+          "#PicanteLovers",
+          "#FoodChallenge",
+          "#SalsaAhumada",
+          "#CocinaLatina",
+          "#ComidaLatina",
+          "#FoodieColombia",
+          "#RecetasColombianas",
+          "#SancochoLovers",
+          "#CarneAsada",
           "#ComidaReal",
-          "#PicanteVida",
-          "#SalsaLovers",
-          "#HechoAMano",
-          "#SinConservantes"
+          "#SaborAutentico",
+          "#FoodiesDecolombia",
+          "#CulturaFoodie",
+          "#SalsaHot",
+          "#PicanteMexicano"
         ],
         "hashtags_cantidad": 25
       },
@@ -328,49 +376,23 @@
       "publicacion_id": null
     },
     {
-      "id": "cal-ec026e",
+      "id": "cal-e72fdc",
       "dia": "domingo",
-      "fecha": "2026-12-13",
-      "hora_publicacion": "12:00",
-      "tipo_contenido": "post",
-      "pilar": "como_comprar",
-      "objetivo": "ventas",
-      "concepto": "Post de conversión directa. Diseño tipográfico con llamado a acción claro. Texto principal: 'Domingo de parranda, de familia, de esas comidas que duran horas. Ya sabes qué le falta.' CTA visual grande: 'Escríbenos al WhatsApp — link en bio — y te contamos cómo llega hasta tu puerta.' Diseño limpio, sin saturar. Incluye número de WhatsApp visible en la imagen: wa.me/573005864523. Copy caption: 'El domingo sin buena salsa es un domingo desperdiciado. Hoy despachamos. Escríbenos y listo. 🌶️'",
+      "fecha": "2026-12-20",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "educacion",
+      "concepto": "Story de cierre de semana con tip rápido de maridaje. Formato: texto animado o diseño estático simple. Mensaje: '¿Caldo de costilla el domingo? Dos gotas de Tatemada Ahumada y ya no es domingo cualquiera.' Fondo cálido, tipografía grande y legible. Sin sticker de venta, solo contenido de valor. Tono cómplice, como el consejo que te da alguien en la cocina familiar. Referencia directa al ritual del almuerzo dominical colombiano.",
       "material_sugerido": [
-        "agente/generado/post_conversion_domingo_cta.png"
+        "agente/crear/story_tip_maridaje_caldo_domingo.png"
       ],
       "contenido_copy": {
-        "hook": "El domingo sin buena salsa es un domingo desperdiciado.",
-        "cuerpo": "Esa parranda familiar, esa mesa que dura horas, ese momento donde todos dicen 'faltó algo'... ya saben qué era. Hoy despachamos. Escríbenos y listo. 🌶️",
-        "cta": "Pídela aquí → https://wa.me/573005864523\n\n¿Tú con qué plato del domingo la estrenarías primero?",
-        "hashtags": [
-          "#SalsasBestial",
-          "#BestialSauce",
-          "#SalsaTatemada",
-          "#SaborBestial",
-          "#PicanteBestial",
-          "#SalsaArtesanal",
-          "#SalsaPicante",
-          "#ComidasColombianas",
-          "#ParrillaColombia",
-          "#DomingoEnFamilia",
-          "#ComidaLatina",
-          "#AhumadoNatural",
-          "#FoodieColombia",
-          "#RecetasCaseras",
-          "#GrillLovers",
-          "#SaborLatino",
-          "#CocinaEnCasa",
-          "#PicanteLovers",
-          "#MadeInColombia",
-          "#FoodiesDeColombia",
-          "#SalsasGourmet",
-          "#DomingoDeParranda",
-          "#AntojosDelDomingo",
-          "#SaborAutentico",
-          "#EnviamosATodoColombia"
-        ],
-        "hashtags_cantidad": 25
+        "hook": "",
+        "cuerpo": "",
+        "cta": "Responde: ¿cómo quedó el tuyo?",
+        "hashtags": [],
+        "hashtags_cantidad": 0
       },
       "brief_capcut_path": null,
       "video_generado_path": null,
@@ -380,5 +402,5 @@
       "publicacion_id": null
     }
   ],
-  "notas_estrategia": "Sin material visual disponible, toda la producción recae en contenido generado por el agente: texto, diseño tipográfico, ilustración y video animado. Con engagement en 3.36% y cero seguidores nuevos la semana anterior, la estrategia prioriza Reels para aprovechar el alcance orgánico del algoritmo 2026, abre con un hook provocador el lunes para capturar atención fría, y cierra el domingo con conversión directa vía WhatsApp. Se alterna pilar cada día evitando repetición consecutiva. Los dos Reels llevan los hooks más agresivos de la semana. El carrusel educativo va a mitad de semana para retener a quienes ya nos descubrieron. Las Stories funcionan como hilo conductor diario que humaniza la marca sin depender de fotos del producto. Distribución: lunes, miércoles, jueves, viernes y domingo tienen publicaciones en feed/reel/carrusel; martes y sábado se cubren con stories para respetar el límite de 4 piezas diarias y dar respiro al feed."
+  "notas_estrategia": "Semana sin material visual disponible, por lo que todo el contenido debe ser creado desde cero por el agente (ilustraciones, diseños tipográficos, videos generados o grabados). Sin datos de formato ganador de la semana anterior, se prioriza Reels según las reglas de algoritmo 2026. El engagement del 3.36% es saludable pero con 0 nuevos seguidores, esta semana se enfoca en contenido de alto potencial de compartir (entretenimiento + educación) para ampliar alcance, con al menos 1 pieza clara de conversión/venta. Se alterna entre los pilares: Humor Picante, Educación, Recetas, Behind The Scenes, Retos, Lifestyle y Promociones. Los hooks de los Reels son los más agresivos de la semana. Distribución: Lunes, Miércoles, Jueves, Viernes y Sábado tienen 2 piezas; Martes y Domingo tienen 1-2 piezas. Ningún día supera 4 piezas. Intervalo mínimo de 90 minutos respetado en todos los días con múltiples publicaciones."
 }
