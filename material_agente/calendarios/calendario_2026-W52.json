@@ -1,0 +1,256 @@
+{
+  "semana": "2026-W52",
+  "fecha_inicio": "2026-12-21",
+  "fecha_fin": "2026-12-27",
+  "fecha_generacion": "2026-12-21T21:55:52.119149",
+  "estado": "borrador",
+  "campana_activa": null,
+  "entradas": [
+    {
+      "id": "cal-5b8e42",
+      "dia": "lunes",
+      "fecha": "2026-12-21",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "post",
+      "pilar": "educacion_sobre_salsas",
+      "objetivo": "educacion",
+      "concepto": "Post estático con diseño tipográfico fuerte. Título: 'El tatemado no es un proceso. Es una religión.' Copy explicando qué significa tatemar un chile — el fuego directo, el humo, la piel quemada que se convierte en sabor. Sin imágenes del producto, solo texto sobre fondo oscuro con elementos gráficos de llamas sutiles. Tono: reverent pero con actitud. Hook: dato sorpresa sobre el origen prehispánico del tatemado. CTA: guardar el post para cuando alguien te pregunte qué hace especial a una salsa ahumada.",
+      "material_sugerido": [
+        "agente/diseño/post_educacion_tatemado_lunes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-67620b",
+      "dia": "lunes",
+      "fecha": "2026-12-21",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "humor_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "Story con encuesta interactiva. Fondo negro, texto blanco. Pregunta: '¿Cómo vas a terminar el 2026?' Opción A: 'Con comida sin sabor' / Opción B: 'Con Salsa Bestial en la mesa'. Sticker de encuesta nativo de Instagram. Tono irreverente, sin presión de venta. El objetivo es activar interacción y calentar el algoritmo para el reel del martes.",
+      "material_sugerido": [
+        "agente/diseño/story_encuesta_humor_lunes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-05f4ff",
+      "dia": "martes",
+      "fecha": "2026-12-22",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "story",
+      "pilar": "como_comprar",
+      "objetivo": "ventas",
+      "concepto": "Story de recordatorio de compra con urgencia de temporada. Texto directo: 'Última semana del año. ¿Ya tienes tu salsa para las cenas?' Flecha animada apuntando al enlace en bio. Fondo con textura oscura. Sin emojis excesivos. CTA claro: 'Pide por WhatsApp hoy' con el número visible. Tono de amigo que te recuerda algo importante, no de publicidad.",
+      "material_sugerido": [
+        "agente/diseño/story_compra_martes.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-967a69",
+      "dia": "martes",
+      "fecha": "2026-12-22",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "reel",
+      "pilar": "retos_y_pruebas_de_picante",
+      "objetivo": "entretenimiento",
+      "concepto": "REEL — Hook más fuerte #1 de la semana. Video generado con motion graphics o animación 2D. Concepto: 'El reto de la cena navideña'. Narrativa visual: una mesa de Nochebuena típica colombiana — bandeja paisa, pernil, natilla — y en cada plato aparece la Salsa Tatemada Ahumada como el elemento que 'salva' la comida. Hook de apertura (primeros 3 segundos): texto en pantalla que dice 'Tu familia cocina rico. Pero sin esto, le falta algo.' Audio: tendencia de fin de año en Reels latinoamericanos. Duración: 15-20 segundos. CTA final: 'Enlace en bio para pedirla antes del 24.' Copy del caption: arranca con pregunta retórica sobre la cena familiar. Máximo 3 emojis.",
+      "material_sugerido": [
+        "agente/video/reel_reto_navidad_martes.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-368f4a",
+      "dia": "miercoles",
+      "fecha": "2026-12-23",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "story",
+      "pilar": "testimonios_y_ugc",
+      "objetivo": "comunidad",
+      "concepto": "Story de llamado a comunidad. Texto: 'Si ya probaste la Bestial, queremos ver tu cara.' Instrucción clara: etiquetar a Salsas Bestial en sus stories con el frasco o con su plato. Fondo oscuro con tipografía bold. Sin imágenes de producto porque no hay material disponible — el protagonismo lo tiene el llamado a la acción. Sticker de mención para facilitar el tag. Tono: invitación genuina, no obligación.",
+      "material_sugerido": [
+        "agente/diseño/story_ugc_miercoles.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-230a5e",
+      "dia": "miercoles",
+      "fecha": "2026-12-23",
+      "hora_publicacion": "20:00",
+      "tipo_contenido": "post",
+      "pilar": "lifestyle_y_comunidad",
+      "objetivo": "comunidad",
+      "concepto": "Post de cierre emocional de año. Diseño tipográfico con frase de la marca: 'El 2026 tuvo de todo. Esperamos que al menos la comida haya estado buena.' Fondo texturizado oscuro, tipografía grande, sin producto visible. El objetivo es conexión emocional con la audiencia en la recta final del año. Copy en caption: reflexión corta y coloquial sobre terminar el año con sabor — referencia cultural a las tradiciones colombianas de diciembre (novenas, pernil, familia). Sin bullets. Sin corporativismo.",
+      "material_sugerido": [
+        "agente/diseño/post_lifestyle_cierre_año_miercoles.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-587355",
+      "dia": "jueves",
+      "fecha": "2026-12-24",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "story",
+      "pilar": "promociones_y_lanzamientos",
+      "objetivo": "ventas",
+      "concepto": "Story de Nochebuena con CTA de conversión directa. Es el día de mayor intención de compra de la semana. Texto: 'Nochebuena sin Bestial... eso no existe.' Botón de WhatsApp directo integrado en la story. Fondo rojo oscuro con detalles gráficos de llamas sutiles — sin modificar logo ni etiqueta. CTA: 'Escríbenos ahora' con enlace directo a wa.me/573005864523. Tono urgente pero festivo. Máximo 2 emojis.",
+      "material_sugerido": [
+        "agente/diseño/story_venta_nochebuena_jueves.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-e4b5ca",
+      "dia": "jueves",
+      "fecha": "2026-12-24",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "post",
+      "pilar": "recetas_y_maridajes",
+      "objetivo": "engagement",
+      "concepto": "Post de Nochebuena con maridaje específico. Diseño tipográfico elegante pero con actitud. Título: 'Lo que va con el pernil esta noche.' Copy: descripción sensorial de cómo la Salsa Tatemada Ahumada complementa el pernil navideño colombiano — el ahumado que potencia el cerdo, el picante que corta la grasa, el tatemado que recuerda a la leña de la abuela. Sin imágenes de producto disponibles, el diseño vive en el texto y la tipografía. CTA: guardar para usarlo en la cena. No más de 3 emojis en el caption.",
+      "material_sugerido": [
+        "agente/diseño/post_receta_pernil_nochebuena_jueves.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-2f0d39",
+      "dia": "viernes",
+      "fecha": "2026-12-25",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "reel",
+      "pilar": "behind_the_scenes",
+      "objetivo": "awareness",
+      "concepto": "REEL — Hook más fuerte #2 de la semana. Navidad. Video de motion graphics o animación. Concepto: 'Mientras todos descansan, el sabor no para.' Narrativa: proceso visual abstracto del tatemado — fuego, humo, transformación — representado con animación, sin necesidad de material filmado. Hook de apertura: texto en pantalla '¿Sabes cuánto fuego necesita una salsa para ser buena de verdad?' Duración: 20-25 segundos. Audio: sonido de fuego crepitando + música ambiente. Cierre con logo y CTA suave: 'Enlace en bio.' Este reel es de awareness puro — no vende directamente, construye marca en un día de alto consumo de contenido.",
+      "material_sugerido": [
+        "agente/video/reel_bts_tatemado_navidad_viernes.mp4"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-fde453",
+      "dia": "sabado",
+      "fecha": "2026-12-26",
+      "hora_publicacion": "12:00",
+      "tipo_contenido": "carrusel",
+      "pilar": "educacion_sobre_salsas",
+      "objetivo": "educacion",
+      "concepto": "Carrusel educativo: '5 cosas que hacen diferente a una salsa ahumada de verdad.' Slide 1 (portada): título provocador — 'No todas las salsas que dicen ser ahumadas, lo son.' Slides 2-5: cada uno explica una característica del ahumado real vs. el artificial — el tatemado directo al fuego, el color natural, la textura sin conservantes artificiales, el olor que no engaña. Slide final: CTA suave hacia el enlace en bio. Diseño: tipografía bold sobre fondos oscuros con gradientes de naranja/rojo. Sin imágenes de producto porque no hay material. El carrusel vive en el diseño gráfico y el copy. Este formato premia el tiempo de permanencia — ideal para el algoritmo.",
+      "material_sugerido": [
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide1.png",
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide2.png",
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide3.png",
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide4.png",
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide5.png",
+        "agente/diseño/carrusel_educacion_ahumado_sabado_slide6.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-48a518",
+      "dia": "sabado",
+      "fecha": "2026-12-26",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "story",
+      "pilar": "como_comprar",
+      "objetivo": "ventas",
+      "concepto": "Story post-navidad con ángulo de 'ya se fue la cena, viene el año nuevo'. Texto: 'La cena ya pasó. El Año Nuevo viene. ¿Vas a llegar sin salsa otra vez?' Enlace directo a WhatsApp. Tono de humor leve con urgencia real. Fondo oscuro, tipografía blanca bold. CTA: botón de WhatsApp visible. Sin emojis innecesarios.",
+      "material_sugerido": [
+        "agente/diseño/story_compra_postnavidad_sabado.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    },
+    {
+      "id": "cal-d32413",
+      "dia": "domingo",
+      "fecha": "2026-12-27",
+      "hora_publicacion": "19:00",
+      "tipo_contenido": "post",
+      "pilar": "lifestyle_y_comunidad",
+      "objetivo": "comunidad",
+      "concepto": "Post de cierre de semana y antesala de fin de año. Diseño tipográfico con mensaje de comunidad: 'Quedan 4 días para el 2027. Que el picante no falte.' Copy en caption: reflexión corta sobre lo que significa terminar el año con sabor — sin sentimentalismos corporativos, como lo diría alguien real que ama cocinar. Referencia cultural: el sancocho del 31, las uvas de medianoche, el brindis con aguardiente. Pregunta al final del caption para activar comentarios: '¿Qué vas a cocinar el 31?' Sin bullets. Sin más de 3 emojis.",
+      "material_sugerido": [
+        "agente/diseño/post_comunidad_cierre_semana_domingo.png"
+      ],
+      "contenido_copy": null,
+      "brief_capcut_path": null,
+      "video_generado_path": null,
+      "imagen_compuesta_path": null,
+      "imagenes_carrusel_paths": [],
+      "estado": "pendiente",
+      "publicacion_id": null
+    }
+  ],
+  "notas_estrategia": "Semana 52 del año — última semana del 2026. Estrategia enfocada en cerrar el año con fuerza emocional y conversión. Sin material propio disponible, todo el contenido será generado por el agente (diseño, copy, dirección creativa). Se prioriza Reels por ventaja algorítmica en 2026. El engagement base del 3.36% es sólido; el objetivo es superarlo con hooks más agresivos y contenido de cierre de año que genere conversación. Distribución: Lunes (educación), Martes (entretenimiento/reel), Miércoles (comunidad/story), Jueves (venta/conversión), Viernes (entretenimiento/reel), Sábado (carrusel educativo), Domingo (lifestyle/comunidad). Se alterna pilar cada día. Al menos 1 pieza de conversión directa (jueves). Los reels del martes y viernes tienen los hooks más fuertes de la semana. Límite de 4 piezas diarias respetado. Intervalo mínimo de 90 minutos entre publicaciones garantizado."
+}

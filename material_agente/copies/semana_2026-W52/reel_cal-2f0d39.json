@@ -1,0 +1,41 @@
+{
+  "hook": "¿Sabes cuánto fuego necesita una salsa para ser buena de verdad?",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Pantalla negra. Una chispa aparece desde el centro y explota lentamente hacia los bordes. Efecto de calor distorsionando el aire — como el shimmer que se ve sobre el asador.",
+      "texto_pantalla": "¿Sabes cuánto fuego necesita una salsa para ser buena de verdad?"
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Animación abstracta de llamas que suben en capas — tonos naranja, rojo y negro. El fuego no es decorativo: consume, transforma. Humo que sube en espiral y se convierte en vapor.",
+      "texto_pantalla": "Mientras todos descansan en Navidad..."
+    },
+    {
+      "segundo": "8-20",
+      "visual": "Transición visual: el humo da forma a un chile tatemándose — silueta abstracta, sin hiperrealismo. La silueta se quema, se oscurece, se concentra. Gotas de salsa cayendo en cámara lenta animada. El proceso se ve lento, deliberado, casi ceremonial. El color va del naranja vivo al café oscuro ahumado.",
+      "texto_pantalla": "...el sabor no para. Tatemado. Ahumado. Sin atajos."
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Fade suave al logo de Salsas Bestial sobre fondo oscuro. Sin filtros, sin alteraciones. Logo limpio, centrado. Brillo mínimo de fondo como brasa apagándose.",
+      "texto_pantalla": "Salsas Bestial — Enlace en bio."
+    }
+  ],
+  "caption": "El tatemado no espera días festivos. 🔥 Esto es lo que pasa antes de que llegue a tu mesa.",
+  "cta": "Pídela aquí → https://wa.me/573005864523 — ¿Con cuál plato navideño la combinarías tú?",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaArtesanal",
+    "#Tatemado",
+    "#PicanteNavideño",
+    "#BehindTheScenes",
+    "#SalsaPicante",
+    "#ComidaLatina",
+    "#AhumadoReal",
+    "#FoodiesLatam",
+    "#NocheBuena"
+  ],
+  "mood_musica": "energetico",
+  "hook_audio": null
+}

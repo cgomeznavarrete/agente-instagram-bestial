@@ -1,0 +1,17 @@
+{
+  "texto_principal": "¿Cómo vas a terminar el 2026?",
+  "texto_secundario": "Sé honesto.",
+  "cta": "Vota y no te mientas",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "Opción A: Con comida sin sabor 😶 / Opción B: Con Salsa Bestial en la mesa 🔥"
+  },
+  "descripcion_visual": "Fondo negro puro. Texto principal en blanco, tipografía bold centrada en el tercio superior de la pantalla. Texto secundario 'Sé honesto.' en blanco, tamaño pequeño, justo debajo — como un susurro incómodo. Sticker de encuesta nativo de Instagram posicionado en el centro-bajo de la pantalla. Sin imágenes del producto. Sin adornos. La austeridad visual es parte del chiste.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#PicanteLovers",
+    "#ComidaConSabor",
+    "#SalsaArtesanal"
+  ]
+}

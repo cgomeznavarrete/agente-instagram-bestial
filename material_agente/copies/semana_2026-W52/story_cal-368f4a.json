@@ -1,0 +1,17 @@
+{
+  "texto_principal": "Si ya la probaste, muéstranos tu cara.",
+  "texto_secundario": "Etiquétanos en tu story con el frasco o tu plato 🔥",
+  "cta": "Etiqueta @salsasbestial en tu próxima story",
+  "elemento_interactivo": {
+    "tipo": "pregunta",
+    "contenido": "¿Ya probaste la Bestial? Cuéntanos qué pusiste primero 👇"
+  },
+  "descripcion_visual": "Fondo negro 100% con tipografía bold blanca centrada. Sin producto. La mención @salsasbestial como sticker nativo de Instagram, colocado justo debajo del texto secundario para facilitar el tag. Sin filtros, sin decoración extra. El peso visual lo carga el texto.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaPicante",
+    "#Picante",
+    "#FoodiesLatam",
+    "#SalsaArtesanal"
+  ]
+}

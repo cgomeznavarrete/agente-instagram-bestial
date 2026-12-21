@@ -1,0 +1,41 @@
+{
+  "hook": "Tu familia cocina rico. Pero sin esto, le falta algo.",
+  "guion_video": [
+    {
+      "segundo": "0-3",
+      "visual": "Texto animado en pantalla, tipografía bold sobre fondo oscuro cálido. Sin producto todavía.",
+      "texto_pantalla": "Tu familia cocina rico. Pero sin esto, le falta algo."
+    },
+    {
+      "segundo": "3-8",
+      "visual": "Animación 2D de mesa navideña colombiana típica: bandeja paisa, pernil dorado, natilla humeante. Planos rápidos, cortes al ritmo de la música. Todo se ve bien... pero algo falta.",
+      "texto_pantalla": "La cena está lista. El pernil está perfecto. La natilla, impecable."
+    },
+    {
+      "segundo": "8-20",
+      "visual": "Un frasco de Salsa Tatemada Ahumada 'cae del cielo' animado sobre cada plato. Efecto de brillo o destello en cada aterrizaje. Las comidas reaccionan visualmente — como si cobraran vida. Plano final: toda la mesa reunida con la salsa al centro.",
+      "texto_pantalla": "Ahí estaba lo que faltaba. 🔥"
+    },
+    {
+      "segundo": "20-25",
+      "visual": "Frasco de Salsa Tatemada Ahumada en primer plano, animado con movimiento sutil. Logo de Salsas Bestial aparece limpio en esquina inferior.",
+      "texto_pantalla": "Pídela antes del 24 — enlace en bio."
+    }
+  ],
+  "caption": "¿En serio vas a llegar a la cena de Nochebuena sin traer nada... o vas a llegar con lo que salva el plato? La Tatemada Ahumada ya está lista para el 24.",
+  "cta": "Pídela aquí → https://wa.me/573005864523 — ¿A quién en tu familia le urge una de estas en el plato?",
+  "hashtags": [
+    "#SalsasBestial",
+    "#TatemadaAhumada",
+    "#NocheBuenaColombia",
+    "#SalsaPicante",
+    "#RetoPicante",
+    "#CenaNavideña",
+    "#BandejaPaisa",
+    "#SalsasArtesanales",
+    "#PicanteNavideño",
+    "#ComidaColombiana"
+  ],
+  "mood_musica": "energetico",
+  "hook_audio": null
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "ultima_actualizacion": "2026-12-15T11:08:07.960348",
+  "ultima_actualizacion": "2026-12-21T21:59:09.287887",
   "banco_ideas": [
     {
       "id": "idea-4428a483",
@@ -3119,6 +3119,126 @@
       "concepto": "Secuencia de 3 stories tipo cuenta regresiva para una promoción o disponibilidad limitada: primera story con solo '48 horas', segunda con una foto del frasco sin texto, tercera con el precio y el link directo a WhatsApp. Diseño minimalista, sin saturar con información.",
       "notas": "La urgencia fragmentada en tres stories obliga a seguir la secuencia y aumenta la tensión de compra. El minimalismo en diseño contrasta con el ruido visual típico de promociones y llama más la atención.",
       "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-6f6c6e81",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "retos_y_pruebas_de_picante",
+      "concepto": "Reel de 30 segundos mostrando la reacción de alguien probando la Salsa Tatemada Ahumada por primera vez directo de la cuchara, sin comida. Sin edición exagerada, solo la cara honesta y el comentario espontáneo al final.",
+      "notas": "Las reacciones genuinas al picante son de los contenidos más compartidos en latinoamérica. No requiere producción costosa y genera curiosidad inmediata en quienes aún no conocen el producto.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-eebd5197",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "educacion_sobre_salsas",
+      "concepto": "Carrusel de 5 slides explicando qué significa que una salsa esté 'tatemada': el proceso real, por qué cambia el sabor, qué ingredientes se tuestan y cómo eso la diferencia de una salsa cruda. Lenguaje directo, nada académico.",
+      "notas": "Educa sin aburrir y posiciona a Salsas Bestial como referente de conocimiento. Genera guardados masivos porque la gente quiere entender qué está comiendo.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-17c88e89",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "recetas_y_maridajes",
+      "concepto": "Foto del frasco junto a unos huevos revueltos con arepa o tostada —desayuno cotidiano latinoamericano— con un copy que hable de transformar lo más simple del día en algo memorable.",
+      "notas": "El desayuno es el momento más identificable y compartido del día. Muestra accesibilidad del producto y lo integra en la rutina diaria sin parecer aspiracional ni lejano.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-f315fd8b",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "como_comprar",
+      "concepto": "Story de 2 slides: el primero muestra el frasco con texto '¿Cuánto tiempo llevas mirándola?' y el segundo tiene el enlace directo a WhatsApp con un mensaje pre-cargado tipo 'Quiero mi Salsa Tatemada Ahumada'.",
+      "notas": "Ataca directamente la fricción de compra con humor. El copy interpela al seguidor que ya conoce el producto pero no ha dado el paso. Conversión directa y medible.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-933c2ca0",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "recetas_y_maridajes",
+      "concepto": "Reel de 25 segundos mostrando la misma comida antes y después de agregar la salsa —un arroz blanco aburrido vs el mismo arroz con la Tatemada Ahumada encima— con sonido satisfactorio del chisporroteo o el toque final.",
+      "notas": "El formato 'antes y después' nunca falla. Visual, rápido y deja claro el valor del producto sin necesidad de explicar nada. Alto potencial de shares entre cocineros caseros.",
+      "prioridad": "alta",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-5963189a",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "humor_picante",
+      "concepto": "Foto del frasco con un copy que haga referencia directa al tipo de persona que pone salsa en absolutamente todo —incluso donde 'no debería'— escrito como si fuera una confesión de WhatsApp entre amigos.",
+      "notas": "Genera identificación inmediata y comentarios del tipo 'ese soy yo'. El humor de identidad funciona muy bien para aumentar interacción orgánica y etiquetado de amigos.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-8fc81641",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "carrusel",
+      "pilar": "behind_the_scenes",
+      "concepto": "Carrusel de 4 slides mostrando el proceso de producción de forma honesta: las manos trabajando, los ingredientes antes de tatemar, el color real de la salsa en proceso y el frasco terminado. Sin filtros, sin estética perfecta.",
+      "notas": "La autenticidad artesanal es el mayor diferenciador frente a salsas industriales. Este contenido construye confianza y justifica el precio sin tener que decirlo explícitamente.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-be5ce2be",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "story",
+      "pilar": "testimonios_y_ugc",
+      "concepto": "Story con encuesta: 'Si le regalas un frasco a alguien, ¿quién sería?' con dos opciones que representen perfiles opuestos —el amigo asador del domingo vs la abuela que cocina todo con sazón. Luego una segunda story con los resultados.",
+      "notas": "Las encuestas de identidad generan participación alta con cero esfuerzo del usuario. También sirven como investigación de mercado informal sobre quién regala el producto.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-8f2ec675",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "reel",
+      "pilar": "lifestyle_y_comunidad",
+      "concepto": "Reel corto mostrando el frasco viajando a lugares inesperados —un estadio, una playa, una oficina— al estilo del 'gnomo viajero', con texto superpuesto como si la salsa tuviera voz propia y quisiera estar en todas partes.",
+      "notas": "Formato lúdico que humaniza la marca. Fácil de replicar con diferentes locaciones y puede convertirse en serie. Muy compartible y rompe la monotonía del feed de producto.",
+      "prioridad": "media",
+      "usado": false,
+      "fecha_uso": null
+    },
+    {
+      "id": "idea-0759e522",
+      "fecha_generacion": "2026-12-21",
+      "origen": "claude",
+      "tipo_sugerido": "post",
+      "pilar": "promociones_y_lanzamientos",
+      "concepto": "Foto del frasco con una nota escrita a mano al lado —como si alguien dejara un mensaje— que diga algo como 'ya casi se acaba' o 'queda poco'. Copy que genere urgencia real sin sonar a publicidad forzada.",
+      "notas": "La escasez percibida es uno de los disparadores de compra más efectivos. La nota manuscrita le da un toque artesanal y personal que refuerza la identidad de marca y hace la urgencia más creíble.",
+      "prioridad": "baja",
       "usado": false,
       "fecha_uso": null
     }

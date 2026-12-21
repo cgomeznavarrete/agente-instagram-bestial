@@ -1,0 +1,67 @@
+{
+  "caption_principal": "Hay salsas que huelen a ahumado porque les echaron humo líquido. Y hay salsas que huelen así porque pasaron por fuego de verdad. La diferencia... se nota en el primer mordisco. Desliza → y te explico cómo distinguirlas.",
+  "cta_caption": "¿Alguna vez compraste una salsa 'ahumada' que olía raro apenas la abriste? Cuéntanos abajo. 🔥",
+  "hashtags": [
+    "#SalsasBestial",
+    "#SalsaAhumada",
+    "#PicanteDeVerdad",
+    "#SalsaArtesanal",
+    "#FoodLovers",
+    "#CocinaMexicana",
+    "#Tatemado",
+    "#SaborReal",
+    "#SalsasCaseras",
+    "#PicanteMX"
+  ],
+  "slides": [
+    {
+      "numero": 1,
+      "titulo": "No todas las salsas que dicen ser ahumadas, lo son.",
+      "subtitulo": "Aprende a distinguir el ahumado real del disfraz.",
+      "descripcion_visual": "Fondo negro profundo con gradiente sutil de naranja quemado en la esquina inferior derecha. Tipografía bold blanca para el título, ocupando 70% del slide. El subtítulo en gris claro, tipografía más delgada. Sensación de brasa apagada. Sin imágenes de producto.",
+      "tipo": "portada"
+    },
+    {
+      "numero": 2,
+      "titulo": "El ahumado real empieza en el fuego, no en un frasco de químicos.",
+      "subtitulo": "Tatemar = poner el chile directo a la llama hasta que la piel se quema. Eso no se fabrica en laboratorio.",
+      "descripcion_visual": "Fondo oscuro carbón con una textura visual de ceniza o madera quemada en el borde izquierdo (ilustración o textura gráfica, no foto). Título en tipografía bold naranja intenso. Subtítulo en blanco, cuerpo pequeño. Número de slide discreto en esquina superior.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 3,
+      "titulo": "El color no miente — si es demasiado uniforme, desconfía.",
+      "subtitulo": "El ahumado natural deja tonos disparejos: café oscuro, negro en los bordes, rojo vivo en el centro. No es 'feo'. Es honesto.",
+      "descripcion_visual": "Fondo degradado de rojo oscuro a negro. En el centro, un círculo gráfico abstracto que simula los tonos disparejos del chile tatemado — manchas de color en naranja, café y negro, sin ser foto. Tipografía blanca bold dominando la parte superior.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 4,
+      "titulo": "La textura te dice si usaron conservantes de más.",
+      "subtitulo": "Una salsa ahumada de verdad tiene cuerpo. No es aguada, no es perfectamente lisa. Tiene carácter — como debe ser.",
+      "descripcion_visual": "Fondo negro con gradiente naranja tenue en la parte inferior. Tipografía bold blanca para el título. Subtítulo en gris claro. Se puede incluir una línea gráfica ondulada o trazo irregular que simule textura sin ser imagen del producto.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 5,
+      "titulo": "El olor es la prueba que nadie puede falsificar del todo.",
+      "subtitulo": "Humo líquido huele a química. El tatemado real huele a leña, a tierra, a abuela cocinando en comal. Si lo has olido, sabes exactamente de qué hablo.",
+      "descripcion_visual": "Fondo muy oscuro con un gradiente casi invisible de rojo burdeos. Tipografía bold en blanco para el título. El subtítulo ligeramente más grande que en slides anteriores para darle peso emocional. Sensación cálida y nostálgica en la paleta.",
+      "tipo": "contenido"
+    },
+    {
+      "numero": 6,
+      "titulo": "Nuestra Salsa Tatemada Ahumada no tiene nada que esconder.",
+      "subtitulo": "Fuego real. Color natural. Sin humo líquido. Sin artificios. — Salsas Bestial",
+      "descripcion_visual": "Fondo negro con gradiente de naranja intenso que sube desde abajo como brasa viva. Título en tipografía bold blanca, grande. Subtítulo en naranja claro o dorado. Logo de Salsas Bestial centrado en la parte inferior. Sin imagen de producto. El diseño habla por sí solo.",
+      "tipo": "cta"
+    },
+    {
+      "numero": 7,
+      "titulo": "¿Quieres probarla?",
+      "subtitulo": "Encuéntrala en el enlace de nuestra bio. 🌶",
+      "descripcion_visual": "Fondo negro puro. Título en tipografía bold naranja, centrado y grande. Subtítulo en blanco. Flecha gráfica o ícono minimalista apuntando hacia arriba (simulando 'ir a bio'). Logo de Salsas Bestial en la esquina inferior. Diseño limpio, sin saturar — el mensaje es simple y directo.",
+      "tipo": "cta"
+    }
+  ]
+}

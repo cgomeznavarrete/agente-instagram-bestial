@@ -1,0 +1,17 @@
+{
+  "texto_principal": "¿Vas a llegar sin salsa otra vez?",
+  "texto_secundario": "La cena ya pasó. El Año Nuevo viene.",
+  "cta": "Escríbenos ahora → wa.me/573005864523",
+  "elemento_interactivo": {
+    "tipo": "encuesta",
+    "contenido": "¿Cómo llegaste a Navidad? | Con salsa 🔥 / Sin salsa (error)"
+  },
+  "descripcion_visual": "Fondo negro sólido. Tipografía blanca bold en dos bloques: texto secundario arriba en tamaño mediano, texto principal debajo en tamaño grande dominando la pantalla. Botón de WhatsApp verde institucional en la parte inferior con el enlace visible. Sin filtros sobre el producto. Si aparece el frasco de Salsa Tatemada Ahumada, debe ser fotografía real sin alteraciones de color ni deformaciones. Composición centrada, minimalista, contraste alto.",
+  "hashtags_ocultos": [
+    "#SalsasBestial",
+    "#SalsaTatemada",
+    "#AñoNuevo",
+    "#Picante",
+    "#SalsaArtesanal"
+  ]
+}
